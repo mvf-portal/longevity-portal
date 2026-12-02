@@ -1,21 +1,21 @@
 {
  "hub": "Knowledge-Hub Gesundes Altern & Longevity",
  "domain": "longevity.m-vf.de",
- "datum": "2026-12-01",
+ "datum": "2026-12-02",
  "stand": "terminiert",
- "titel": "MVF Longevity-Newsletter 01.12.2026",
- "betreff": "Neueste Studien - Gesundes Altern und Longevity – 1. Dezember 2026",
+ "titel": "MVF Longevity-Newsletter 02.12.2026",
+ "betreff": "Neueste Studien - Gesundes Altern und Longevity – 2. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43112064",
-  "43109258",
-  "43108898",
-  "43108139",
-  "43102337",
-  "42892446"
+  "43115532",
+  "43115290",
+  "43114458",
+  "43111823",
+  "43108296",
+  "43104308"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100243",
- "termin_utc": "2026-12-01T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100298",
+ "termin_utc": "2026-12-02T09:00:00+00:00",
  "empfaenger": 18,
  "listengroesse": 5839,
  "beanstandungen": [],
@@ -23,7 +23,7 @@
  "pool": {
   "geholt": 220,
   "bekannt": 118,
-  "pool": 50,
+  "pool": 51,
   "gewaehlt": 6,
   "neu": 6
  },
