@@ -2455,7 +2455,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "6. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "6. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2466,6 +2466,51 @@ const STUDIES = [
     sum:"Querschnittsstudie an 336 älteren Chines:innen mit Prefrailty oder Frailty zur Analyse von Faktoren, die mit der Vorbereitung auf künftige Pflegebedarfe assoziiert sind.",
     result:"Älter, mehr chronische Erkrankungen, bessere Familienfunktion, höhere Gesundheitskompetenz und stärkere Resilienz waren mit höheren Scores für Pflegevorbereitung verbunden (adjustiertes R²=0,286). Landwohnung, städtische Grundversicherung und unabhängige ADL waren mit niedrigeren Scores assoziiert. Der Einfluss von Alter und Gesundheitskompetenz erfolgte teilweise indirekt über andere Faktoren; die Pfadmuster unterschieden sich zwischen Prefrailty und Frailty.",
     transfer:"China, aber konzeptionell auf deutsches Modell der Versorgungsplanung übertragbar – Rahmen ist international"
+  },
+  {
+    journal:"J Int Med Res", year:"2026", pmid:"43122407",
+    author:"Tian Y et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Frailty und Insulinresistenz erhöhen Hüftfrakturrisiko bei älteren Chinesen um 40 Prozent pro Jahr",
+    sum:"Prospektive Längsschnittstudie (2011–2020) mit 1.685 Älteren (≥65 Jahre) aus der China Health and Retirement Longitudinal Study untersuchte Assoziation von Triglyzerid-Glukose-Frailty-Index und Frailty-Index mit Hüftfrakturrisiko mittels Cox-Modellen.",
+    result:"Triglyzerid-Glukose-Frailty-Index: jede 1-Punkt-Zunahme assoziiert mit 40 % höherem Frakturrisiko (HR = 1,40; 95%-KI 1,23–1,60; p &lt; 0,001); höchstes vs. niedrigstes Tertil: HR = 2,85 (95%-KI 1,71–4,75). Frailty-Index zeigte ähnliche Assoziation. Diskriminatorische Leistung beider Indizes vergleichbar (AUC 0,656 vs. 0,660).",
+    transfer:"China-Kohortendaten; Übertragbarkeit auf Deutschland begrenzt durch unterschiedliche Altersstruktur und genetische Variabilität"
+  },
+  {
+    journal:"Prim Health Care Res Dev", year:"2026", pmid:"43116961",
+    author:"Block H et al.", pubdate:"01.12.2026",
+    added:"01.12.2026",
+    title:"Multidisziplinäre Primärversorgung für ältere Menschen: Finanzierung und Fragmentierung hemmen koordinierte Teamarbeit",
+    sum:"Erklärende Mixed-Methods-Studie mit nationale Umfrage (n = 263) und Interviews (n = 8) zur Charakterisierung multidisziplinärer Primärversorgungsteams für gesundes Altern in Australien, Barrieren und Ermöglichungsfaktoren.",
+    result:"Dienste überwiegend Face-to-Face (55,1 % in Kliniken, 63,3 % im Zuhause); Schwerpunkt auf Älteren (80,2 % ≥65 Jahre) mit chronischen Erkrankungen (72 %), Multimorbidität (71,1 %), Demenz (70,6 %) und Frailty (64,5 %). Barrieren: Finanzierungslimits, fragmentiertes System. Ermöglichungsfaktoren: Kommunikation, Co-Location. Finanzierungslimits behindern Koordination und Fachrolle-Ausweitung.",
+    transfer:"Australien – ähnliche Versicherungsstruktur wie Deutschland, Ergebnisse zu Finanzierungsbarrieren relevant"
+  },
+  {
+    journal:"Nutrients", year:"2026", pmid:"43092896",
+    author:"Ros E et al.", pubdate:"13.11.2026",
+    added:"26.11.2026",
+    title:"Langzeitkonsum von Nüssen bei älteren Erwachsenen verändert Körperzusammensetzung nicht erheblich",
+    sum:"2-Jahres-RCT an 326 älteren Erwachsenen (63–79 Jahre) in Barcelona untersuchte Auswirkungen von Walnusskonsum (15 % der täglichen Energiezufuhr) versus Kontrolle auf Körperzusammensetzung per DEXA-Messung.",
+    result:"Nach 2 Jahren traten Zunahmen der Gesamtkörper- und Android-Fettmasse sowie Abnahmen der Gynoid-Fettmasse und fettfreien Masse unabhängig von Gruppe auf. Walnussdiät zeigte keine signifikanten Effekte auf primäre Endpunkte, außer kleiner Erhöhung des Android-Gynoid-Verhältnisses bei Frauen. Ergebnis unterstützt Unbedenklichkeit von Nüssen bezüglich Adipositas.",
+    transfer:"Barcelona-Zentrum mit vergleichbarem Sozialversicherungssystem, generalisierbarkeit für südeuropäische Populationen begrenzt"
+  },
+  {
+    journal:"J Crohns Colitis", year:"2026", pmid:"43109215",
+    author:"Li X et al.", pubdate:"07.11.2026",
+    added:"30.11.2026",
+    title:"Entzündliche Darmerkrankung beschleunigt biologisches Altern und erhöht Sterblichkeits- und Hospitalisierungsrisiko",
+    sum:"Längsschnittstudie der UK Biobank mit 3.673 IBD-Patienten untersuchte biologische Alterungsmarker (Telomerlänge, PhenoAge-Beschleunigung, Homeostase-Dysregulationsscore) und Frailty als Prädiktoren für IBD-Risiko und Prognose über 13,5 Jahre Nachverfolgung.",
+    result:"Homeostase-Dysregulationsscore erhöhte IBD-Risiko um 11 % pro Standardabweichung (HR = 1,11; 95%-KI 1,08–1,15), Frailty-Index um 16 % (HR = 1,16; 95%-KI 1,11–1,22). IBD-Patienten zeigten größere Zunahme der PhenoAge-Beschleunigung als Kontrollen (β = 1,251). Biologische Alterung und Frailty waren mit erhöhtem Mortalitäts- und Hospitalisierungsrisiko assoziiert.",
+    transfer:"UK Biobank-Daten, vergleichbare Routinedokumentation mit deutschem Versicherungssystem"
+  },
+  {
+    journal:"Nat Aging", year:"2026", pmid:"42855600",
+    author:"Menzel L et al.", pubdate:"09.10.2026",
+    added:"09.10.2026",
+    title:"Geschlechtsspezifische Immunseneszenz: Jüngere Männer zeigen Abbau schützender T-Zellen",
+    sum:"Mechanistische Studie mit Mausmodellen und Daten von Humantissue untersuchte geschlechtsspezifische Unterschiede in der T-Zell-Alterung und zeigte, wie beschleunigte naive CD8-T-Zell-Depletion bei Männern die Lymphknoten-Kontraktion vorantreibt und Infektionsanfälligkeit erhöht.",
+    result:"Männer zeigen frühere Depletion naiver CD8-T-Zellen durch Differenzierung in virtuelle Gedächtnis-Zellen. Therapeutische Thymus-Regeneration durch Androgen-Ablation repopulierte naive CD8-T-Zellen in Lymphknoten, verstärkte krebsspezifische T-Zell-Reaktionen und verbesserte Reaktion auf Immuncheckpoint-Blockade bei männlichen Mäusen.",
+    transfer:"Mechanistische Grundlagen; Humandaten begrenzt – übertragbarkeit auf klinische Immunintervention unklar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2480,7 +2525,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "05.12.2026";
+const ZUL_STAND = "06.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 4;
