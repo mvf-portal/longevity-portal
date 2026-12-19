@@ -1,5 +1,120 @@
 [
  {
+  "pmid": "43200596",
+  "journal": "J Int Med Res",
+  "year": "2026",
+  "author": "Atzori SM et al.",
+  "pubdate": "16.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1177/03000605261511100",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Italienisches Register, vergleichbar mit deutschen Klinikeigenschaften und DRG-Dokumentation",
+  "title": "Frailty-Index zur Mortalitätsprognose bei hospitalisierten älteren Patienten",
+  "sum": "Retrospektive multizentrische Kohortenstudie mit 3.348 Patienten ≥65 Jahren aus italienischem Klinikregister zur Validierung eines Deficit-Accumulation-Frailty-Index als Vorhersagewerkzeug für Mortalität im stationären Setting.",
+  "result": "Im Vergleich zum niedrigsten Frailty-Tertil zeigten Patienten im mittleren Tertil ein 2,0-fach erhöhtes (95%-KI: 1,55–2,57) und im höchsten ein 2,99-fach erhöhtes (2,25–3,97) Sterblichkeitsrisiko (p<0,0001). Cox-Regression bestätigte ähnliche Ergebnisse (HR Tertil 3: 2,78; 95%-KI: 2,15–2,91). Der Index war konsistent mit Sterblichkeit assoziiert und ermöglicht automatisiertes Frailty-Screening aus Routinedaten.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43187139",
+  "journal": "JACC Cardiovasc Interv",
+  "year": "2026",
+  "author": "Tomii D et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1016/j.jcin.2026.10.026",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, vergleichbar mit deutschem Gesundheitssystem; externe Validität für Deutschland gegeben",
+  "title": "Lebenserwartung nach transkatheter Aortenklappenersatz: Schweizer Registry-Analyse",
+  "sum": "Prospektive Kohortenstudie mit 13.651 Patienten aus SwissTAVI-Registry (2011–2023) zur Lebenszeitverlustquantifizierung nach erfolgreichem transfemoralem TAVR im Vergleich zur alters-, geschlechts- und jahrespezifischen Schweizer Allgemeinbevölkerung.",
+  "result": "Mittlere Lebenszeiteinbuße nach TAVR betrug 0,29 Jahre (95%-KI: 0,26–0,32) bei 5 Jahren, 0,84 Jahre (0,78–0,90) bei 8 Jahren und 1,28 Jahre (1,20–1,36) bei 10 Jahren. Verlust war größer bei jüngeren und bei Patienten mit hohem Operationsrisiko. Kardiovaskuläre und extrakardiakale Komorbiditäten verschärften den Effekt.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43185792",
+  "journal": "Scand J Prim Health Care",
+  "year": "2026",
+  "author": "Sebjørnsen I et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1080/02813432.2026.2766612",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, skandinavisches Versicherungssystem, direkter Transfer auf deutsches Notfallwesen fraglich",
+  "title": "FastFrail zur Früherkennung von Gebrechlichkeit in der Notfallversorgung",
+  "sum": "Prospektive Validierungsstudie an 578 Patienten ≥70 Jahren in vier norwegischen Notfallzentren (2024–2025) zur Genauigkeit des 3-Item-Frailty-Screening-Tools FastFrail für Vorhersage ungünstiger Ergebnisse nach medizinischen Notrufen.",
+  "result": "FastFrail-Frailty (≥1 Punkt) war assoziiert mit erhöhtem Risiko für Pflegebedarf (RR 4,66; 95%-KI: 1,91–11,40), Institutionalisierung (RR 5,86; 2,62–13,08) und reduzierter Mobilität (RR 2,16; 1,17–4,00). Mortalität (4%) trat überwiegend bei Frailen auf. FastFrail und Clinical Frailty Scale zeigten ähnliche Risikocluster.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43144635",
+  "journal": "Maturitas",
+  "year": "2026",
+  "author": "Wu L et al.",
+  "pubdate": "30.11.2026",
+  "added": "06.12.2026",
+  "doi": "10.1016/j.maturitas.2026.109203",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Fünf Länder, aber auch deutsche Daten möglich; Mechanismus ist bevölkerungsunabhängig",
+  "title": "Gebrechlichkeit und soziale Aktivität vermitteln Effekt von Armut auf Depression im Alter",
+  "sum": "Längsschnittstudie mit 32.837 Personen ≥45 Jahren aus fünf internationalen Kohorten (China, England, USA, Mexiko, Europa) zur Rolle von Frailty und sozialen Aktivitäten als Mediatoren zwischen sozioökonomischem Status und depressiven Symptomen.",
+  "result": "Höherer SES assoziiert mit niedrigeren depressiven Symptomen (gepoolter Effekt β=−0,071; 95%-KI: −0,082 bis −0,059). ~28% dieser Assoziation war vermittelt: Frailty war größter Mediator (β=−0,013; 13–24% kohorteneigene Bereiche), soziale Aktivität sekundär (β=−0,005; 6–11%). Frailty-Effekt war konsistent, stärker bei Frauen, ≥65 Jahren und Unverheirateten.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43132087",
+  "journal": "Lancet Healthy Longev",
+  "year": "2026",
+  "author": "Khan E et al.",
+  "pubdate": "03.12.2026",
+  "added": "03.12.2026",
+  "doi": "10.1016/j.lanhl.2026.100941",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbares EU-Gesundheitssystem, EHR-Datenqualität ähnlich deutschen Kliniken",
+  "title": "Deep-Learning-gestützter elektronischer Frailty-Index vorhersagt Sterblichkeit über alle Altersgruppen",
+  "sum": "Bevölkerungsbasierte Kohortenstudie mit 193.636 Personen (Alter 35–103 Jahre) in Finnland (2010–2023) mit 53-Item-eFI aus strukturierten und unstrukturierten Klinikinformationen mittels NLP; Prognose für Sterblichkeit, Infektionen, Frakturen.",
+  "result": "eFI-Trajektorien beschleunigten sich ab 65 Jahren deutlich. Schwere Gebrechlichkeit assoziiert mit Mortalität (HR 7,31; 95%-KI: 6,82–7,82), Infektionen (HR 7,16; 6,51–7,86) und Frakturen (HR 2,52; 2,24–2,83). eFI zeigte bessere/vergleichbare Diskriminanz als Hospital Frailty Risk Score und Charlson-Index. Risikoeffekte nahmen von jungen zu älteren Altersgruppen zu.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43051216",
+  "journal": "Lancet Healthy Longev",
+  "year": "2026",
+  "author": "Yellon T et al.",
+  "pubdate": "18.11.2026",
+  "added": "18.11.2026",
+  "doi": "10.1016/j.lanhl.2026.100942",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europa und weltweit, aber hauptsächlich EU-Länder; Erkenntnisse zu Versorgungssystem-Barrieren direkt auf Deutschland übertragbar",
+  "title": "Berufserfahrungen in der Altenpflege europaweit: Ressourcenmangel und emotionale Belastung",
+  "sum": "Qualitative Inhaltsanalyse von 2.196 freien Textantworten von Gesundheitsfachkräften aus 60 Ländern (78,9% Europa) zum Erleben von Arbeit mit älteren Menschen, durchgeführt im Rahmen der COST-Action PROGRAMMING 2023–2024.",
+  "result": "Sieben übergeordnete Themen identifiziert; zentral: Systemmängel als Haupthindernis. Fachkräfte berichten intrinsische Belohnung durch Beziehungspflege, aber moralisches Leid durch Ressourcenmangel, Bildungslücken und niedrigen Berufsstatus. Emotionale Arbeit ist grundlegend, aber weitgehend unsichtbar. Respekt, Empathie, Geduld und Mitgefühl wurden als Kernkompetenzen, nicht als Persönlichkeitsmerkmale, anerkannt.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43182449",
   "journal": "Drug Des Devel Ther",
   "year": "2026",

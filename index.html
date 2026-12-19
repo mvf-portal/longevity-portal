@@ -2455,62 +2455,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Drug Des Devel Ther", year:"2026", pmid:"43182449",
-    author:"Ye M et al.", pubdate:"09.12.2026",
-    added:"14.12.2026",
-    title:"Endogener Biomarker für Arzneistoffwechsel und Gebrechlichkeit im Alter",
-    sum:"Kombinierte populationspharmakokinetische und Machine-Learning-Analyse an 72 hospitalisierten Patienten ab 60 Jahren zur Assoziation zwischen dem endogenen Marker Coproporphyrin I, Rosuvastatin-Clearance und Frailty-Status.",
-    result:"Coproporphyrin I korrelierte negativ mit oraler Rosuvastatin-Clearance (Exponent −0,566); Frail-Patienten zeigten 52,8 % niedrigere Clearance als nicht-gebrechliche. XGBoost-Klassifikation erreichte AUC 0,800 (95%-KI 0,590–1,000); Coproporphyrin I war das wichtigste Merkmal für Frailty-Vorhersage.",
-    transfer:"Chinesische Kohortendaten; Prinzip der OATP1B-Funktion als Marker ist universal anwendbar."
+    journal:"J Int Med Res", year:"2026", pmid:"43200596",
+    author:"Atzori SM et al.", pubdate:"16.12.2026",
+    added:"17.12.2026", doi:"10.1177/03000605261511100",
+    pubtype:["Journal Article", "Multicenter Study", "Observational Study"], errata:[],
+    title:"Frailty-Index zur Mortalitätsprognose bei hospitalisierten älteren Patienten",
+    sum:"Retrospektive multizentrische Kohortenstudie mit 3.348 Patienten ≥65 Jahren aus italienischem Klinikregister zur Validierung eines Deficit-Accumulation-Frailty-Index als Vorhersagewerkzeug für Mortalität im stationären Setting.",
+    result:"Im Vergleich zum niedrigsten Frailty-Tertil zeigten Patienten im mittleren Tertil ein 2,0-fach erhöhtes (95%-KI: 1,55–2,57) und im höchsten ein 2,99-fach erhöhtes (2,25–3,97) Sterblichkeitsrisiko (p&lt;0,0001). Cox-Regression bestätigte ähnliche Ergebnisse (HR Tertil 3: 2,78; 95%-KI: 2,15–2,91). Der Index war konsistent mit Sterblichkeit assoziiert und ermöglicht automatisiertes Frailty-Screening aus Routinedaten.",
+    transfer:"Italienisches Register, vergleichbar mit deutschen Klinikeigenschaften und DRG-Dokumentation"
   },
   {
-    journal:"Eur Neuropsychopharmacol", year:"2026", pmid:"43051034",
-    author:"Schaars KK et al.", pubdate:"18.11.2026",
-    added:"18.11.2026",
-    title:"Arzneimittelstoffwechsel im Alter: Systematische Übersicht zu CYP-Polymorphismen",
-    sum:"Systematische Übersicht von 23 Studien zu Alter- und Geschlechtsgefällen in der hepatischen CYP450-Aktivität bei gesunden Erwachsenen.",
-    result:"Heterogene Befunde ohne einheitliche Alters- oder Geschlechtsmuster. CYP1A2-Aktivität höher bei Männern, Rauchen konsistent erhöhend, orale Kontrazeptiva reduzierten Aktivität. Eine altersabhängige Dosisanpassung wird nicht gestützt. Für CYP3A und CYP2D6 liegen begrenzte Daten zu Alterseffekten vor.",
-    transfer:"Europäische und internationale Kohorten; Befunde gelten für deutschsprachige Praxis zur Polypharmazie im Alter."
+    journal:"Scand J Prim Health Care", year:"2026", pmid:"43185792",
+    author:"Sebjørnsen I et al.", pubdate:"14.12.2026",
+    added:"14.12.2026", doi:"10.1080/02813432.2026.2766612",
+    pubtype:["Journal Article", "Multicenter Study", "Validation Study"], errata:[],
+    title:"FastFrail zur Früherkennung von Gebrechlichkeit in der Notfallversorgung",
+    sum:"Prospektive Validierungsstudie an 578 Patienten ≥70 Jahren in vier norwegischen Notfallzentren (2024–2025) zur Genauigkeit des 3-Item-Frailty-Screening-Tools FastFrail für Vorhersage ungünstiger Ergebnisse nach medizinischen Notrufen.",
+    result:"FastFrail-Frailty (≥1 Punkt) war assoziiert mit erhöhtem Risiko für Pflegebedarf (RR 4,66; 95%-KI: 1,91–11,40), Institutionalisierung (RR 5,86; 2,62–13,08) und reduzierter Mobilität (RR 2,16; 1,17–4,00). Mortalität (4%) trat überwiegend bei Frailen auf. FastFrail und Clinical Frailty Scale zeigten ähnliche Risikocluster.",
+    transfer:"Norwegen, skandinavisches Versicherungssystem, direkter Transfer auf deutsches Notfallwesen fraglich"
   },
   {
-    journal:"J Speech Lang Hear Res", year:"2026", pmid:"42993558",
-    author:"Günzel K et al.", pubdate:"10.12.2026",
-    added:"06.11.2026",
-    title:"Auditorisch-motorische Synchronisation bei Aphasie und im Älterwerden",
-    sum:"Querschnittsstudie an 16 Personen mit Aphasie und 32 altersgerechten Kontrollen zur Fähigkeit der Synchronisation zwischen Hörinput und motorischer Ausgabe bei Metronom-Tippen und Sprach-zu-Sprach-Aufgaben.",
-    result:"Personen mit Aphasie zeigten reduzierte Synchronisationsfähigkeit in beiden Aufgabentypen gegenüber Kontrollen. In beiden Gruppen waren bessere auditorische, musikalische und linguistische prosodische Fähigkeiten mit verbesserter Speech-to-Speech-Synchronisation assoziiert. Ergebnisse unterstreichen Bedeutung individueller Variabilität für Rehabilitation.",
-    transfer:"Potsdam, Deutschland; Befunde zur auditorisch-motorischen Kopplung relevant für Sprachtherapie im Alter."
+    journal:"JACC Cardiovasc Interv", year:"2026", pmid:"43187139",
+    author:"Tomii D et al.", pubdate:"14.12.2026",
+    added:"14.12.2026", doi:"10.1016/j.jcin.2026.10.026",
+    pubtype:["Journal Article", "Observational Study", "Multicenter Study", "Comparative Study"], errata:[],
+    title:"Lebenserwartung nach transkatheter Aortenklappenersatz: Schweizer Registry-Analyse",
+    sum:"Prospektive Kohortenstudie mit 13.651 Patienten aus SwissTAVI-Registry (2011–2023) zur Lebenszeitverlustquantifizierung nach erfolgreichem transfemoralem TAVR im Vergleich zur alters-, geschlechts- und jahrespezifischen Schweizer Allgemeinbevölkerung.",
+    result:"Mittlere Lebenszeiteinbuße nach TAVR betrug 0,29 Jahre (95%-KI: 0,26–0,32) bei 5 Jahren, 0,84 Jahre (0,78–0,90) bei 8 Jahren und 1,28 Jahre (1,20–1,36) bei 10 Jahren. Verlust war größer bei jüngeren und bei Patienten mit hohem Operationsrisiko. Kardiovaskuläre und extrakardiakale Komorbiditäten verschärften den Effekt.",
+    transfer:"Schweiz, vergleichbar mit deutschem Gesundheitssystem; externe Validität für Deutschland gegeben"
   },
   {
-    journal:"Proc Natl Acad Sci U S A", year:"2026", pmid:"42975933",
-    author:"Schowe AM et al.", pubdate:"10.11.2026",
-    added:"03.11.2026",
-    title:"Epigenetische Altersbeschleunigung während Pandemie bei Kindern und Jugendlichen",
-    sum:"Prospektive Längsstudie an 1.028 Personen (359 Kinder, 385 Jugendliche, 284 Erwachsene) mit Speichel-DNA vor und nach Pandemie-Phasen zur Messung von vier epigenetischen Uhren.",
-    result:"Signifikante Zunahme epigenetischer Altersbeschleunigung (PedBE: b = 0,17, p &lt; 0,0001; GrimAge2: b = 0,08, p &lt; 0,0001) und Aging-Tempo (DunedinPACE: b = 0,13, p &lt; 0,0001) in allen Altersgruppen. Prä-Pandemie-Gesundheit und elterlicher sozioökonomischer Status assoziiert mit Änderung; bei Jugendlichen höhere wahrgenommene Pandemie-Last mit größerer Steigerung (DunedinPACE: b = 0,04, p = 0,01). Adoleszenz zeigt sich als sensitive Phase.",
-    transfer:"Deutschland – repräsentativ für europäische Länder mit ähnlicher Pandemie-Chronologie und Belastungsprofile."
+    journal:"Lancet Healthy Longev", year:"2026", pmid:"43132087",
+    author:"Khan E et al.", pubdate:"03.12.2026",
+    added:"03.12.2026", doi:"10.1016/j.lanhl.2026.100941",
+    pubtype:["Journal Article"], errata:[],
+    title:"Deep-Learning-gestützter elektronischer Frailty-Index vorhersagt Sterblichkeit über alle Altersgruppen",
+    sum:"Bevölkerungsbasierte Kohortenstudie mit 193.636 Personen (Alter 35–103 Jahre) in Finnland (2010–2023) mit 53-Item-eFI aus strukturierten und unstrukturierten Klinikinformationen mittels NLP; Prognose für Sterblichkeit, Infektionen, Frakturen.",
+    result:"eFI-Trajektorien beschleunigten sich ab 65 Jahren deutlich. Schwere Gebrechlichkeit assoziiert mit Mortalität (HR 7,31; 95%-KI: 6,82–7,82), Infektionen (HR 7,16; 6,51–7,86) und Frakturen (HR 2,52; 2,24–2,83). eFI zeigte bessere/vergleichbare Diskriminanz als Hospital Frailty Risk Score und Charlson-Index. Risikoeffekte nahmen von jungen zu älteren Altersgruppen zu.",
+    transfer:"Finnland, vergleichbares EU-Gesundheitssystem, EHR-Datenqualität ähnlich deutschen Kliniken"
   },
   {
-    journal:"Arch Gerontol Geriatr", year:"2026", pmid:"43019841",
-    author:"Zhu RC et al.", pubdate:"23.10.2026",
-    added:"12.11.2026",
-    title:"Familiengeschichte Diabetes und beschleunigtes biologisches Altern",
-    sum:"Querschnittsstudie an 235.580 Teilnehmern aus UK Biobank und NHANES zu Assoziation zwischen Familiengeschichte Diabetes und biologischer Altersbeschleunigung bei nicht-diabetischen Personen.",
-    result:"Familiengeschichte Diabetes assoziiert mit KDMAge-Beschleunigung (UK: β = 0,858, p &lt; 0,001; NHANES: β = 0,548, p = 0,049) und PhenoAge-Beschleunigung (UK: β = 0,177, p &lt; 0,001; NHANES: β = 0,262, p = 0,004). Indirekte Effekte über Muskel-BMI-Verhältnis (6,5–22,2 %) und Insulin-Resistenz-Indizes (28,6–41,9 %) nachgewiesen; longitudinale Kohärenzmuster kohortenspezifisch.",
-    transfer:"UK Biobank und NHANES; Mechanismen gelten für prävention bei Adipositas und Insulinresistenz in Deutschland."
+    journal:"Maturitas", year:"2026", pmid:"43144635",
+    author:"Wu L et al.", pubdate:"30.11.2026",
+    added:"06.12.2026", doi:"10.1016/j.maturitas.2026.109203",
+    pubtype:["Journal Article"], errata:[],
+    title:"Gebrechlichkeit und soziale Aktivität vermitteln Effekt von Armut auf Depression im Alter",
+    sum:"Längsschnittstudie mit 32.837 Personen ≥45 Jahren aus fünf internationalen Kohorten (China, England, USA, Mexiko, Europa) zur Rolle von Frailty und sozialen Aktivitäten als Mediatoren zwischen sozioökonomischem Status und depressiven Symptomen.",
+    result:"Höherer SES assoziiert mit niedrigeren depressiven Symptomen (gepoolter Effekt β=−0,071; 95%-KI: −0,082 bis −0,059). ~28% dieser Assoziation war vermittelt: Frailty war größter Mediator (β=−0,013; 13–24% kohorteneigene Bereiche), soziale Aktivität sekundär (β=−0,005; 6–11%). Frailty-Effekt war konsistent, stärker bei Frauen, ≥65 Jahren und Unverheirateten.",
+    transfer:"Fünf Länder, aber auch deutsche Daten möglich; Mechanismus ist bevölkerungsunabhängig"
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43181736",
-    author:"Donno A et al.", pubdate:"23.09.2026",
-    added:"13.12.2026",
-    title:"Produktive Aktivitäten und Lebenszufriedenheit im Alter: Geschlechtsspezifische Unterschiede",
-    sum:"Italienische Querschnittsstudie an 10.021 Personen ab 60 Jahren zur Beziehung zwischen Zeit für produktive Aktivitäten und Lebenszufriedenheit.",
-    result:"Lebenszufriedenheit im Alter ist nicht mit produktiver Aktivität per se assoziiert, sondern mit der Zeitdauer für spezifische Aktivitäten und deren Kontext. Freiwilligenarbeit erhöht die Lebenszufriedenheit nur bei Männern, Kinderbetreuung nur bei Frauen; Erwerbstätigkeit am Wochenende wirkt sich bei beiden Geschlechtern negativ aus.",
-    transfer:"Italien, vergleichbare südeuropäische Sozialversicherungssysteme mit familistischen Strukturen."
+    journal:"Lancet Healthy Longev", year:"2026", pmid:"43051216",
+    author:"Yellon T et al.", pubdate:"18.11.2026",
+    added:"18.11.2026", doi:"10.1016/j.lanhl.2026.100942",
+    pubtype:["Journal Article"], errata:[],
+    title:"Berufserfahrungen in der Altenpflege europaweit: Ressourcenmangel und emotionale Belastung",
+    sum:"Qualitative Inhaltsanalyse von 2.196 freien Textantworten von Gesundheitsfachkräften aus 60 Ländern (78,9% Europa) zum Erleben von Arbeit mit älteren Menschen, durchgeführt im Rahmen der COST-Action PROGRAMMING 2023–2024.",
+    result:"Sieben übergeordnete Themen identifiziert; zentral: Systemmängel als Haupthindernis. Fachkräfte berichten intrinsische Belohnung durch Beziehungspflege, aber moralisches Leid durch Ressourcenmangel, Bildungslücken und niedrigen Berufsstatus. Emotionale Arbeit ist grundlegend, aber weitgehend unsichtbar. Respekt, Empathie, Geduld und Mitgefühl wurden als Kernkompetenzen, nicht als Persönlichkeitsmerkmale, anerkannt.",
+    transfer:"Europa und weltweit, aber hauptsächlich EU-Länder; Erkenntnisse zu Versorgungssystem-Barrieren direkt auf Deutschland übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2535,7 +2541,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "18.12.2026";
+const NEWS_STAND = "19.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},
