@@ -2455,68 +2455,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Int Med Res", year:"2026", pmid:"43200596",
-    author:"Atzori SM et al.", pubdate:"16.12.2026",
-    added:"17.12.2026", doi:"10.1177/03000605261511100",
-    pubtype:["Journal Article", "Multicenter Study", "Observational Study"], errata:[],
-    title:"Frailty-Index zur Mortalitätsprognose bei hospitalisierten älteren Patienten",
-    sum:"Retrospektive multizentrische Kohortenstudie mit 3.348 Patienten ≥65 Jahren aus italienischem Klinikregister zur Validierung eines Deficit-Accumulation-Frailty-Index als Vorhersagewerkzeug für Mortalität im stationären Setting.",
-    result:"Im Vergleich zum niedrigsten Frailty-Tertil zeigten Patienten im mittleren Tertil ein 2,0-fach erhöhtes (95%-KI: 1,55–2,57) und im höchsten ein 2,99-fach erhöhtes (2,25–3,97) Sterblichkeitsrisiko (p&lt;0,0001). Cox-Regression bestätigte ähnliche Ergebnisse (HR Tertil 3: 2,78; 95%-KI: 2,15–2,91). Der Index war konsistent mit Sterblichkeit assoziiert und ermöglicht automatisiertes Frailty-Screening aus Routinedaten.",
-    transfer:"Italienisches Register, vergleichbar mit deutschen Klinikeigenschaften und DRG-Dokumentation"
-  },
-  {
-    journal:"Scand J Prim Health Care", year:"2026", pmid:"43185792",
-    author:"Sebjørnsen I et al.", pubdate:"14.12.2026",
-    added:"14.12.2026", doi:"10.1080/02813432.2026.2766612",
-    pubtype:["Journal Article", "Multicenter Study", "Validation Study"], errata:[],
-    title:"FastFrail zur Früherkennung von Gebrechlichkeit in der Notfallversorgung",
-    sum:"Prospektive Validierungsstudie an 578 Patienten ≥70 Jahren in vier norwegischen Notfallzentren (2024–2025) zur Genauigkeit des 3-Item-Frailty-Screening-Tools FastFrail für Vorhersage ungünstiger Ergebnisse nach medizinischen Notrufen.",
-    result:"FastFrail-Frailty (≥1 Punkt) war assoziiert mit erhöhtem Risiko für Pflegebedarf (RR 4,66; 95%-KI: 1,91–11,40), Institutionalisierung (RR 5,86; 2,62–13,08) und reduzierter Mobilität (RR 2,16; 1,17–4,00). Mortalität (4%) trat überwiegend bei Frailen auf. FastFrail und Clinical Frailty Scale zeigten ähnliche Risikocluster.",
-    transfer:"Norwegen, skandinavisches Versicherungssystem, direkter Transfer auf deutsches Notfallwesen fraglich"
-  },
-  {
-    journal:"JACC Cardiovasc Interv", year:"2026", pmid:"43187139",
-    author:"Tomii D et al.", pubdate:"14.12.2026",
-    added:"14.12.2026", doi:"10.1016/j.jcin.2026.10.026",
-    pubtype:["Journal Article", "Observational Study", "Multicenter Study", "Comparative Study"], errata:[],
-    title:"Lebenserwartung nach transkatheter Aortenklappenersatz: Schweizer Registry-Analyse",
-    sum:"Prospektive Kohortenstudie mit 13.651 Patienten aus SwissTAVI-Registry (2011–2023) zur Lebenszeitverlustquantifizierung nach erfolgreichem transfemoralem TAVR im Vergleich zur alters-, geschlechts- und jahrespezifischen Schweizer Allgemeinbevölkerung.",
-    result:"Mittlere Lebenszeiteinbuße nach TAVR betrug 0,29 Jahre (95%-KI: 0,26–0,32) bei 5 Jahren, 0,84 Jahre (0,78–0,90) bei 8 Jahren und 1,28 Jahre (1,20–1,36) bei 10 Jahren. Verlust war größer bei jüngeren und bei Patienten mit hohem Operationsrisiko. Kardiovaskuläre und extrakardiakale Komorbiditäten verschärften den Effekt.",
-    transfer:"Schweiz, vergleichbar mit deutschem Gesundheitssystem; externe Validität für Deutschland gegeben"
-  },
-  {
-    journal:"Lancet Healthy Longev", year:"2026", pmid:"43132087",
-    author:"Khan E et al.", pubdate:"03.12.2026",
-    added:"03.12.2026", doi:"10.1016/j.lanhl.2026.100941",
+    journal:"Fam Med Community Health", year:"2026", pmid:"43205986",
+    author:"McMahan E et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1136/fmch-2026-004379",
     pubtype:["Journal Article"], errata:[],
-    title:"Deep-Learning-gestützter elektronischer Frailty-Index vorhersagt Sterblichkeit über alle Altersgruppen",
-    sum:"Bevölkerungsbasierte Kohortenstudie mit 193.636 Personen (Alter 35–103 Jahre) in Finnland (2010–2023) mit 53-Item-eFI aus strukturierten und unstrukturierten Klinikinformationen mittels NLP; Prognose für Sterblichkeit, Infektionen, Frakturen.",
-    result:"eFI-Trajektorien beschleunigten sich ab 65 Jahren deutlich. Schwere Gebrechlichkeit assoziiert mit Mortalität (HR 7,31; 95%-KI: 6,82–7,82), Infektionen (HR 7,16; 6,51–7,86) und Frakturen (HR 2,52; 2,24–2,83). eFI zeigte bessere/vergleichbare Diskriminanz als Hospital Frailty Risk Score und Charlson-Index. Risikoeffekte nahmen von jungen zu älteren Altersgruppen zu.",
-    transfer:"Finnland, vergleichbares EU-Gesundheitssystem, EHR-Datenqualität ähnlich deutschen Kliniken"
+    title:"Gebrechlichkeit schlägt Komorbiditäten: Frailty-Score besser für Sterblichkeit bei akuter COPD",
+    sum:"Retrospektive Kohortenstudie mit 27.286 älteren Patienten (≥40 Jahre) mit akuter COPD-Exazerbation verglich Vorhersagekraft des Hospital Frailty Risk Score (HFRS) und Charlson Comorbidity Index (CCI) für Sterblichkeit und Liegedauer.",
+    result:"HFRS zeigte bessere Unterscheidungsleistung für Sterblichkeit als CCI (AUC 0,679 vs. 0,637). Erhöhte Frailty (HFRS &gt;15) war mit deutlich erhöhter adjustierter Odds für Sterblichkeit verbunden. Kombiniertes Modell HFRS+CCI erreichte nur marginalen zusätzlichen Nutzen (AUC 0,685).",
+    transfer:"USA, vergleichbare Versorgungsstruktur bei akuten Exazerbationen; Frailty-Fokus übertragbar."
   },
   {
-    journal:"Maturitas", year:"2026", pmid:"43144635",
-    author:"Wu L et al.", pubdate:"30.11.2026",
-    added:"06.12.2026", doi:"10.1016/j.maturitas.2026.109203",
-    pubtype:["Journal Article"], errata:[],
-    title:"Gebrechlichkeit und soziale Aktivität vermitteln Effekt von Armut auf Depression im Alter",
-    sum:"Längsschnittstudie mit 32.837 Personen ≥45 Jahren aus fünf internationalen Kohorten (China, England, USA, Mexiko, Europa) zur Rolle von Frailty und sozialen Aktivitäten als Mediatoren zwischen sozioökonomischem Status und depressiven Symptomen.",
-    result:"Höherer SES assoziiert mit niedrigeren depressiven Symptomen (gepoolter Effekt β=−0,071; 95%-KI: −0,082 bis −0,059). ~28% dieser Assoziation war vermittelt: Frailty war größter Mediator (β=−0,013; 13–24% kohorteneigene Bereiche), soziale Aktivität sekundär (β=−0,005; 6–11%). Frailty-Effekt war konsistent, stärker bei Frauen, ≥65 Jahren und Unverheirateten.",
-    transfer:"Fünf Länder, aber auch deutsche Daten möglich; Mechanismus ist bevölkerungsunabhängig"
+    journal:"Tijdschr Gerontol Geriatr", year:"2026", pmid:"43190669",
+    author:"Klaassens M et al.", pubdate:"15.12.2026",
+    added:"15.12.2026", doi:"10.54195/tgg26954",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Altersfreundliche Wohnumgebung: Fußwegqualität ermöglicht Mobilität und soziale Kontakte im Quartier",
+    sum:"Qualitative Fallstudie mit 8 tiefeninterviews und Begehungen in einem niederländischen Wohnquartier (Beijum, Groningen) zum Erleben von Alter und Möglichkeiten physischer Aktivität sowie sozialer Begegnung.",
+    result:"Ältere Bewohner wertschätzten Grünflächen, soziale Kontakte und Nähe von Einrichtungen, fürchteten aber Verkehrssicherheit und mangelnde Fußwegqualität. Spontane Begegnungen entstanden beim Spaziergang oder an lokalen Treffpunkten. Kleine Interventionen (Bänke, Kaffeecke) sowie verbesserte Fußwege könnten unabhängiges Altern und Alltagsinteraktion stärken.",
+    transfer:"Niederlande, vergleichbare Infrastruktur und Altersgesellschaft; Quartiersansatz direkt relevant für deutsche Kommunen."
   },
   {
-    journal:"Lancet Healthy Longev", year:"2026", pmid:"43051216",
-    author:"Yellon T et al.", pubdate:"18.11.2026",
-    added:"18.11.2026", doi:"10.1016/j.lanhl.2026.100942",
+    journal:"Med Pr", year:"2026", pmid:"43158509",
+    author:"Śliwczyński A et al.", pubdate:"15.12.2026",
+    added:"09.12.2026", doi:"10.13075/mp.5893.01747",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Altern und Arbeit: Technische und organisatorische Massnahmen erhöhen Leistungsfähigkeit und Arbeitsfähigkeit bei Älteren",
+    sum:"Narrative Synthese von Fallstudien aus Polen, Österreich, Finnland, Tschechien und UK zu Unterstützungsmassnahmen für ältere Arbeitende (50+), integrierend fünf Interventionsdomänen.",
+    result:"Fünf strategische Domänen identifiziert: Ergonomie und Arbeitsplatzanpassung, digitale Kompetenzentwicklung, flexible Beschäftigung, Gesundheitsförderung und intergenerationales Wissenstransfer. Koordinierte, ganzheitliche Unterstützung – kombiniert mit physischer Anpassung, Kompetenzentwicklung, psychischem Wohlbefinden und Kulturwandel – war in der Literatur mit weniger Fehlzeiten, höherem Engagement und längerer produktiver Erwerbstätigkeit assoziiert.",
+    transfer:"Polen, Österreich, Finnland zentral; europäischer Arbeitsmarktkontext direkt auf Deutschland übertragbar."
+  },
+  {
+    journal:"Arch Esp Urol", year:"2026", pmid:"43207436",
+    author:"Zou S et al.", pubdate:"Nov. 2026",
+    added:"18.12.2026", doi:"10.56434/j.arch.esp.urol.aeu046",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Gebrechlichkeit nach Nierenoperation: Frailty-Index prognostiziert Komplikationen bei älteren Patienten",
+    sum:"Retrospektive Kohortenstudie mit 158 älteren Patienten (≥60 Jahre) nach radikaler Nephrektomie prüfte, ob der CHARLS-modifizierte Frailty-Index kurzfristige Komplikationen innerhalb 30 Tagen vorhersagt.",
+    result:"Gebrechlichkeit (Frailty) war unabhängiger Risikofaktor für Komplikationen (Odds Ratio 3,46, 95%-KI 1,42–8,40, p=0,006). Ein Nomogramm aus vier Variablen (Frailty, Alter, Tumorgröße, Albumin) erzielte AUC 0,770 im Trainingsdatensatz und 0,755 in der Validierungskohorte und zeigte gute Kalibrierung.",
+    transfer:"China-Daten; Frailty-Assessment transferierbar, aber klinische Schwelle und Altersstruktur unterscheiden sich von Deutschland."
+  },
+  {
+    journal:"Arch Gerontol Geriatr", year:"2026", pmid:"42970981",
+    author:"Xu J et al.", pubdate:"29.10.2026",
+    added:"02.11.2026", doi:"10.1016/j.archger.2026.106463",
     pubtype:["Journal Article"], errata:[],
-    title:"Berufserfahrungen in der Altenpflege europaweit: Ressourcenmangel und emotionale Belastung",
-    sum:"Qualitative Inhaltsanalyse von 2.196 freien Textantworten von Gesundheitsfachkräften aus 60 Ländern (78,9% Europa) zum Erleben von Arbeit mit älteren Menschen, durchgeführt im Rahmen der COST-Action PROGRAMMING 2023–2024.",
-    result:"Sieben übergeordnete Themen identifiziert; zentral: Systemmängel als Haupthindernis. Fachkräfte berichten intrinsische Belohnung durch Beziehungspflege, aber moralisches Leid durch Ressourcenmangel, Bildungslücken und niedrigen Berufsstatus. Emotionale Arbeit ist grundlegend, aber weitgehend unsichtbar. Respekt, Empathie, Geduld und Mitgefühl wurden als Kernkompetenzen, nicht als Persönlichkeitsmerkmale, anerkannt.",
-    transfer:"Europa und weltweit, aber hauptsächlich EU-Länder; Erkenntnisse zu Versorgungssystem-Barrieren direkt auf Deutschland übertragbar"
+    title:"Zahngesundheit und Funktionsfähigkeit: Mundgesundheitliche Probleme erhöhen Risiko für Alltagseinschränkungen",
+    sum:"Longitudinale Kohortenstudie mit 6.851 älteren Engländern prüfte, ob zahngesundheitliche Beeinträchtigungen (Kauen, Zahnschmerzen) mit späteren Einschränkungen beim Anziehen, Waschen oder beim Gehen einhergingen.",
+    result:"Mundgesundheitliche Probleme waren mit erhöhtem Risiko für Alltagseinschränkungen assoziiert (Risk Ratio 1,38 in vollständig adjustiertem Modell, 95%-KI 1,21–1,57). Ohne adjustierte Modelle betrug das standardisierte Risiko 15,7% bei Mundproblemen versus 11,4% ohne. Für Aktivitäten des täglichen Lebens (ADL) war die Assoziation besonders stark (RR 1,44, CI 1,19–1,74).",
+    transfer:"England, vergleichbare Altersstruktur und Lebensbedingungen; Effekt unabhängig von Aktivität und Lebensqualität."
+  },
+  {
+    journal:"JMIR Form Res", year:"2026", pmid:"42954807",
+    author:"Liu H et al.", pubdate:"20.10.2026",
+    added:"29.10.2026", doi:"10.2196/95321",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Biologisches Alter und Sterblichkeit: Beschleunigtes Altern prognostiziert Mortalität über drei Kohorten hinweg",
+    sum:"Entwicklung und Validierung eines Tools (BACalc) zur Berechnung des biologischen Alters aus Routinelaborwerten; Vorhersage von Sterblichkeit in drei Kohorten (NHANES, UK Biobank, Dalian-Herzinsuffizienz).",
+    result:"Ein Jahr beschleunigtes biologisches Altern (KDM-Modell) war mit 1,59% erhöhter Mortalitätsgefahr assoziiert (HR 1,016 pro Jahr, 95%-KI 1,016–1,016, p&lt;0,001) in UK Biobank und mit 1,26% in Dalian-Kohorte (HR 1,013, 95%-CI 1,007–1,018). PCA-Dubina-Modell zeigte 1,77% erhöhte Hazard pro Jahr Beschleunigung in UK Biobank.",
+    transfer:"USA und China; biologische Alters-Biomarker prognostizieren Outcome unabhängig vom System, aber Kalibrierung für Deutschland erforderlich."
+  },
+  {
+    journal:"Aging Clin Exp Res", year:"2026", pmid:"43190692",
+    author:"McKeown W et al.", pubdate:"25.09.2026",
+    added:"15.12.2026", doi:"10.1007/s40520-026-03524-y",
+    pubtype:["Journal Article"], errata:[],
+    title:"Geriatrische Ausbildung: Mangelnde Vorbereitung europäischer Medizinstudierender auf Altersmedizin",
+    sum:"Multinational-europäische Querschnittsbefragung von 448 Medizinstudierenden zur Wahrnehmung geriatrischer Themen, verfügbare Lehre und Karriereinteresse.",
+    result:"Studierende berichteten niedrigstes Wissen in Gerodontologie (2,14±1,06), geriatrischer Rehabilitation (2,45±0,95) und Orthogeriatrie (2,54±0,99). Nur 7% wollten Geriatrie beruflich ergreifen, 69,7% hatten formale Lehrveranstaltungen besucht. Hauptunterrichtsform war Vorlesung; aktive Lernmethoden waren gewünscht.",
+    transfer:"Deutschland Mitglied des PROGRAMMING-Netzwerks; Befunde zur medizinischen Ausbildung direkt relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2541,7 +2551,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},

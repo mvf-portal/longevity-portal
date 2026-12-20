@@ -1,5 +1,135 @@
 [
  {
+  "pmid": "43207436",
+  "journal": "Arch Esp Urol",
+  "year": "2026",
+  "author": "Zou S et al.",
+  "pubdate": "Nov. 2026",
+  "added": "18.12.2026",
+  "doi": "10.56434/j.arch.esp.urol.aeu046",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China-Daten; Frailty-Assessment transferierbar, aber klinische Schwelle und Altersstruktur unterscheiden sich von Deutschland.",
+  "title": "Gebrechlichkeit nach Nierenoperation: Frailty-Index prognostiziert Komplikationen bei älteren Patienten",
+  "sum": "Retrospektive Kohortenstudie mit 158 älteren Patienten (≥60 Jahre) nach radikaler Nephrektomie prüfte, ob der CHARLS-modifizierte Frailty-Index kurzfristige Komplikationen innerhalb 30 Tagen vorhersagt.",
+  "result": "Gebrechlichkeit (Frailty) war unabhängiger Risikofaktor für Komplikationen (Odds Ratio 3,46, 95%-KI 1,42–8,40, p=0,006). Ein Nomogramm aus vier Variablen (Frailty, Alter, Tumorgröße, Albumin) erzielte AUC 0,770 im Trainingsdatensatz und 0,755 in der Validierungskohorte und zeigte gute Kalibrierung.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43205986",
+  "journal": "Fam Med Community Health",
+  "year": "2026",
+  "author": "McMahan E et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/fmch-2026-004379",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, vergleichbare Versorgungsstruktur bei akuten Exazerbationen; Frailty-Fokus übertragbar.",
+  "title": "Gebrechlichkeit schlägt Komorbiditäten: Frailty-Score besser für Sterblichkeit bei akuter COPD",
+  "sum": "Retrospektive Kohortenstudie mit 27.286 älteren Patienten (≥40 Jahre) mit akuter COPD-Exazerbation verglich Vorhersagekraft des Hospital Frailty Risk Score (HFRS) und Charlson Comorbidity Index (CCI) für Sterblichkeit und Liegedauer.",
+  "result": "HFRS zeigte bessere Unterscheidungsleistung für Sterblichkeit als CCI (AUC 0,679 vs. 0,637). Erhöhte Frailty (HFRS >15) war mit deutlich erhöhter adjustierter Odds für Sterblichkeit verbunden. Kombiniertes Modell HFRS+CCI erreichte nur marginalen zusätzlichen Nutzen (AUC 0,685).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43190692",
+  "journal": "Aging Clin Exp Res",
+  "year": "2026",
+  "author": "McKeown W et al.",
+  "pubdate": "25.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1007/s40520-026-03524-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland Mitglied des PROGRAMMING-Netzwerks; Befunde zur medizinischen Ausbildung direkt relevant.",
+  "title": "Geriatrische Ausbildung: Mangelnde Vorbereitung europäischer Medizinstudierender auf Altersmedizin",
+  "sum": "Multinational-europäische Querschnittsbefragung von 448 Medizinstudierenden zur Wahrnehmung geriatrischer Themen, verfügbare Lehre und Karriereinteresse.",
+  "result": "Studierende berichteten niedrigstes Wissen in Gerodontologie (2,14±1,06), geriatrischer Rehabilitation (2,45±0,95) und Orthogeriatrie (2,54±0,99). Nur 7% wollten Geriatrie beruflich ergreifen, 69,7% hatten formale Lehrveranstaltungen besucht. Hauptunterrichtsform war Vorlesung; aktive Lernmethoden waren gewünscht.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43190669",
+  "journal": "Tijdschr Gerontol Geriatr",
+  "year": "2026",
+  "author": "Klaassens M et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.54195/tgg26954",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbare Infrastruktur und Altersgesellschaft; Quartiersansatz direkt relevant für deutsche Kommunen.",
+  "title": "Altersfreundliche Wohnumgebung: Fußwegqualität ermöglicht Mobilität und soziale Kontakte im Quartier",
+  "sum": "Qualitative Fallstudie mit 8 tiefeninterviews und Begehungen in einem niederländischen Wohnquartier (Beijum, Groningen) zum Erleben von Alter und Möglichkeiten physischer Aktivität sowie sozialer Begegnung.",
+  "result": "Ältere Bewohner wertschätzten Grünflächen, soziale Kontakte und Nähe von Einrichtungen, fürchteten aber Verkehrssicherheit und mangelnde Fußwegqualität. Spontane Begegnungen entstanden beim Spaziergang oder an lokalen Treffpunkten. Kleine Interventionen (Bänke, Kaffeecke) sowie verbesserte Fußwege könnten unabhängiges Altern und Alltagsinteraktion stärken.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43158509",
+  "journal": "Med Pr",
+  "year": "2026",
+  "author": "Śliwczyński A et al.",
+  "pubdate": "15.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.13075/mp.5893.01747",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Polen, Österreich, Finnland zentral; europäischer Arbeitsmarktkontext direkt auf Deutschland übertragbar.",
+  "title": "Altern und Arbeit: Technische und organisatorische Massnahmen erhöhen Leistungsfähigkeit und Arbeitsfähigkeit bei Älteren",
+  "sum": "Narrative Synthese von Fallstudien aus Polen, Österreich, Finnland, Tschechien und UK zu Unterstützungsmassnahmen für ältere Arbeitende (50+), integrierend fünf Interventionsdomänen.",
+  "result": "Fünf strategische Domänen identifiziert: Ergonomie und Arbeitsplatzanpassung, digitale Kompetenzentwicklung, flexible Beschäftigung, Gesundheitsförderung und intergenerationales Wissenstransfer. Koordinierte, ganzheitliche Unterstützung – kombiniert mit physischer Anpassung, Kompetenzentwicklung, psychischem Wohlbefinden und Kulturwandel – war in der Literatur mit weniger Fehlzeiten, höherem Engagement und längerer produktiver Erwerbstätigkeit assoziiert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "42970981",
+  "journal": "Arch Gerontol Geriatr",
+  "year": "2026",
+  "author": "Xu J et al.",
+  "pubdate": "29.10.2026",
+  "added": "02.11.2026",
+  "doi": "10.1016/j.archger.2026.106463",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, vergleichbare Altersstruktur und Lebensbedingungen; Effekt unabhängig von Aktivität und Lebensqualität.",
+  "title": "Zahngesundheit und Funktionsfähigkeit: Mundgesundheitliche Probleme erhöhen Risiko für Alltagseinschränkungen",
+  "sum": "Longitudinale Kohortenstudie mit 6.851 älteren Engländern prüfte, ob zahngesundheitliche Beeinträchtigungen (Kauen, Zahnschmerzen) mit späteren Einschränkungen beim Anziehen, Waschen oder beim Gehen einhergingen.",
+  "result": "Mundgesundheitliche Probleme waren mit erhöhtem Risiko für Alltagseinschränkungen assoziiert (Risk Ratio 1,38 in vollständig adjustiertem Modell, 95%-KI 1,21–1,57). Ohne adjustierte Modelle betrug das standardisierte Risiko 15,7% bei Mundproblemen versus 11,4% ohne. Für Aktivitäten des täglichen Lebens (ADL) war die Assoziation besonders stark (RR 1,44, CI 1,19–1,74).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "42954807",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Liu H et al.",
+  "pubdate": "20.10.2026",
+  "added": "29.10.2026",
+  "doi": "10.2196/95321",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "USA und China; biologische Alters-Biomarker prognostizieren Outcome unabhängig vom System, aber Kalibrierung für Deutschland erforderlich.",
+  "title": "Biologisches Alter und Sterblichkeit: Beschleunigtes Altern prognostiziert Mortalität über drei Kohorten hinweg",
+  "sum": "Entwicklung und Validierung eines Tools (BACalc) zur Berechnung des biologischen Alters aus Routinelaborwerten; Vorhersage von Sterblichkeit in drei Kohorten (NHANES, UK Biobank, Dalian-Herzinsuffizienz).",
+  "result": "Ein Jahr beschleunigtes biologisches Altern (KDM-Modell) war mit 1,59% erhöhter Mortalitätsgefahr assoziiert (HR 1,016 pro Jahr, 95%-KI 1,016–1,016, p<0,001) in UK Biobank und mit 1,26% in Dalian-Kohorte (HR 1,013, 95%-CI 1,007–1,018). PCA-Dubina-Modell zeigte 1,77% erhöhte Hazard pro Jahr Beschleunigung in UK Biobank.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43200596",
   "journal": "J Int Med Res",
   "year": "2026",
