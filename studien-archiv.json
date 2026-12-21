@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43206960",
+  "journal": "Int J Equity Health",
+  "year": "2026",
+  "author": "Chen X et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12939-026-03036-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Hongkong, vergleichbarer Wohlstand; Methode auf deutsche Regionen übertragbar",
+  "title": "Geografische Disparitäten der Lebenserwartung als lokale Gesundheitsungleichheit",
+  "sum": "Ökologische Analyse der Lebenserwartung in 18 Distrikten Hongkongs über 15 Jahre zur Messung räumlicher Ungleichheit und ihrer Strukturdeterminanten.",
+  "result": "Mittlere Lebenserwartung stieg von 82,3 (2010) auf 86,4 Jahre (2024). Zwischen-Distrikt-Disparität (Standardabweichung) verdoppelte sich von 1,0–1,4 auf 2,9 Jahre. Yau Tsim Mong blieb persistent benachteiligt. Fünf-Jahres-Binnenmigration war einziger statistisch detektierter Strukturfaktor (1,14 Jahre, 95%-KI 0,21–2,07).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43202520",
+  "journal": "Swiss Dent J",
+  "year": "2026",
+  "author": "Stillhart A et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.61872/sdj-2026-03-05",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, deutschsprachig; Lehrmodell direkt auf deutsche Zahnmedizin übertragbar",
+  "title": "Sensibilisierungstraining für geriatrische Zahnmedizin verbessert Empathie, nicht Einstellungen",
+  "sum": "Randomisierte Vorher-Nachher-Studie mit 119 Zahnstudierenden zur Wirkung eines stationsgestützten Simulationstrainings (physische, sensorische, kognitive Einschränkungen) auf Empathie und Alterseinstellungen.",
+  "result": "Empathie signifikant verbessert (M-MSAS-11-Empathie-Subskala: 2,33±0,71 vs. 1,99±0,53, p<0,001). Keine signifikante Änderung der Einstellungen (GAS-14: p=0,290; M-MSAS-11-Einstellungen: p=0,100) oder Alter-Stereotype (ASDS-32: p=0,105). 84,5 % erkannten Wichtigkeit der Gerodontologie; nur 25,4 % fühlten sich unabhängig kompetent.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43020745",
+  "journal": "Lancet Digit Health",
+  "year": "2026",
+  "author": "Lian J et al.",
+  "pubdate": "12.11.2026",
+  "added": "12.11.2026",
+  "doi": "10.1016/j.landig.2026.101060",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank und CPRD-Daten, direkt auf deutsches EHR-System übertragbar",
+  "title": "Elektronische Patientendaten zur Vorhersage des biologischen Alters und der Sterblichkeit",
+  "sum": "Entwicklung eines Deep-Learning-Modells (ClinicalAge) aus routinemäßigen Longitudinal-EHR-Daten, das biologisches Alter vorhersagt und mit Morbidität, Funktionsfähigkeit und Mortalität assoziiert ist.",
+  "result": "ClinicalAge korrelierte mit PhenoAge (R² = 0,819) und zeigte signifikante Assoziationen mit 20 Erkrankungen (Nicht-Krebs), allen Krebsarten (82–91 %) und Mortalität: All-cause Hazard Ratio 1,23 (UK Biobank) und 1,36 (CPRD), Krebsmortalität HR 1,12–1,17, kardiovaskuläre Mortalität HR 1,33–1,36. Mittleres Alter als kritisches Fenster für Beschleunigung identifiziert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43018459",
+  "journal": "Demography",
+  "year": "2026",
+  "author": "Shi J et al.",
+  "pubdate": "01.10.2026",
+  "added": "12.11.2026",
+  "doi": "10.1215/00703370-12916203",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, fundamentale Unterschiede in Sozialversicherung und Migrationsregime – begrenzt übertragbar",
+  "title": "Einbürgerung und Lebenserwartung: Soziale Determinanten der Mortalität",
+  "sum": "Verknüpfung von vollständigen US-Zensus-Daten (1920–1940) mit Sterbeurkunden zur Untersuchung des Einbürgerungsstatus auf Langlebigkeit.",
+  "result": "Eingewanderte Männer, die bis 1930 Bürger waren, lebten 7,6 Monate länger als solche ohne ersten Papiere. Söhne von Vätern, die 1920 Bürger waren, lebten 4,1 Monate länger; frühere Einbürgerung verstärkte den Effekt. Anpassung für väterliches und eigenes SES reduzierte Väter-Effekt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "42960996",
+  "journal": "Brief Bioinform",
+  "year": "2026",
+  "author": "Li H et al.",
+  "pubdate": "01.09.2026",
+  "added": "30.10.2026",
+  "doi": "10.1093/bib/bbag605",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Kohorten; Aging-Clock-Konzept für Versorgung relevant, aber nur als Surrogatmarker",
+  "title": "Blut-Aging-Uhr unterscheidet reversible Krankheitseffekte von biologischem Altern",
+  "sum": "Entwicklung eines Blut-Aging-Prädiktors (BAP) aus 5808 gesunden Individuen; Anwendung zur Messung transienter altersähnlicher Molekularveränderungen bei COVID-19, Sepsis und Depression.",
+  "result": "COVID-19-Patienten zeigten durchschnittliche Transcriptomic-Age-Acceleration (AgeAccel) von 9,34 Jahren; Longitudinalanalyse: AgeAccel stieg während Infektion, fiel während Genesung – reversibel, nicht irreversibel. Erhöhte AgeAccel bei Sepsis, Influenza, Major Depression; assoziiert mit Interferon-Signalisierung und Immunaktivierung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43207436",
   "journal": "Arch Esp Urol",
   "year": "2026",
