@@ -2455,58 +2455,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Swiss Dent J", year:"2026", pmid:"43202520",
-    author:"Stillhart A et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.61872/sdj-2026-03-05",
-    pubtype:["Journal Article"], errata:[],
-    title:"Sensibilisierungstraining für geriatrische Zahnmedizin verbessert Empathie, nicht Einstellungen",
-    sum:"Randomisierte Vorher-Nachher-Studie mit 119 Zahnstudierenden zur Wirkung eines stationsgestützten Simulationstrainings (physische, sensorische, kognitive Einschränkungen) auf Empathie und Alterseinstellungen.",
-    result:"Empathie signifikant verbessert (M-MSAS-11-Empathie-Subskala: 2,33±0,71 vs. 1,99±0,53, p&lt;0,001). Keine signifikante Änderung der Einstellungen (GAS-14: p=0,290; M-MSAS-11-Einstellungen: p=0,100) oder Alter-Stereotype (ASDS-32: p=0,105). 84,5 % erkannten Wichtigkeit der Gerodontologie; nur 25,4 % fühlten sich unabhängig kompetent.",
-    transfer:"Schweiz, deutschsprachig; Lehrmodell direkt auf deutsche Zahnmedizin übertragbar"
+    journal:"Med Pr", year:"2026", pmid:"43162234",
+    author:"Walusiak-Skorupa J et al.", pubdate:"15.12.2026",
+    added:"10.12.2026", doi:"10.13075/mp.5893.01780",
+    pubtype:["Journal Article", "Review", "English Abstract", "Guideline"], errata:[],
+    title:"Arbeitsmedizin und längere Erwerbstätigkeit im Alter: vom Ausschlussmodell zur Gesundheitsförderung",
+    sum:"Qualitative Empfehlungsstudie zur Rolle der Betriebsmedizin bei der Prävention von vorzeitigem Ausscheiden älterer Arbeitnehmer aus dem Arbeitsmarkt.",
+    result:"Betriebsärzte sollten von passiver Tauglichkeitsprüfung zu aktiver Gesundheitsförderung wechseln: präventive Maßnahmen, frühzeitige Interventionen, Anpassung der Arbeitsbedingungen und Zusammenarbeit mit Arbeitgebern und Beschäftigten zur Erhaltung der Arbeitsfähigkeit. Vorbeugende Koordination und individuelle Anpassung reduzieren Risiko vorzeitigen Ausscheidens.",
+    transfer:"Polen, europäische Versicherungssysteme; Betriebsmedizin-Modell auf Deutschland übertragbar."
   },
   {
-    journal:"Lancet Digit Health", year:"2026", pmid:"43020745",
-    author:"Lian J et al.", pubdate:"12.11.2026",
-    added:"12.11.2026", doi:"10.1016/j.landig.2026.101060",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Elektronische Patientendaten zur Vorhersage des biologischen Alters und der Sterblichkeit",
-    sum:"Entwicklung eines Deep-Learning-Modells (ClinicalAge) aus routinemäßigen Longitudinal-EHR-Daten, das biologisches Alter vorhersagt und mit Morbidität, Funktionsfähigkeit und Mortalität assoziiert ist.",
-    result:"ClinicalAge korrelierte mit PhenoAge (R² = 0,819) und zeigte signifikante Assoziationen mit 20 Erkrankungen (Nicht-Krebs), allen Krebsarten (82–91 %) und Mortalität: All-cause Hazard Ratio 1,23 (UK Biobank) und 1,36 (CPRD), Krebsmortalität HR 1,12–1,17, kardiovaskuläre Mortalität HR 1,33–1,36. Mittleres Alter als kritisches Fenster für Beschleunigung identifiziert.",
-    transfer:"UK Biobank und CPRD-Daten, direkt auf deutsches EHR-System übertragbar"
+    journal:"Aging Clin Exp Res", year:"2026", pmid:"43216046",
+    author:"Pak A et al.", pubdate:"23.10.2026",
+    added:"19.12.2026", doi:"10.1007/s40520-026-03548-4",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ernährungsqualität und kognitiver Verfall im Alter: Schutz durch unverarbeitete Lebensmittel",
+    sum:"Querschnittsstudie untersuchte Assoziationen zwischen Verarbeitungsgrad von Lebensmitteln und kognitiven Störungen bei iranischen älteren Erwachsenen.",
+    result:"Höhere Aufnahme unverarbeiteter Lebensmittel war mit niedrigerem Odds der major neurocognitive disorder assoziiert (OR 0,55; 95%-KI: 0,32–0,92). Für verarbeitete und hochverarbeitete Lebensmittel zeigte sich keine statistisch signifikante Assoziation. Längsschnittdaten notwendig zur Klärung der Kausalität.",
+    transfer:"Iran; Methodik übertragbar, aber kulturspezifische Lebensmittelkategorien beachten."
   },
   {
-    journal:"Demography", year:"2026", pmid:"43018459",
-    author:"Shi J et al.", pubdate:"01.10.2026",
-    added:"12.11.2026", doi:"10.1215/00703370-12916203",
+    journal:"Aging Clin Exp Res", year:"2026", pmid:"43216048",
+    author:"Kaur I et al.", pubdate:"16.10.2026",
+    added:"19.12.2026", doi:"10.1007/s40520-026-03534-w",
     pubtype:["Journal Article"], errata:[],
-    title:"Einbürgerung und Lebenserwartung: Soziale Determinanten der Mortalität",
-    sum:"Verknüpfung von vollständigen US-Zensus-Daten (1920–1940) mit Sterbeurkunden zur Untersuchung des Einbürgerungsstatus auf Langlebigkeit.",
-    result:"Eingewanderte Männer, die bis 1930 Bürger waren, lebten 7,6 Monate länger als solche ohne ersten Papiere. Söhne von Vätern, die 1920 Bürger waren, lebten 4,1 Monate länger; frühere Einbürgerung verstärkte den Effekt. Anpassung für väterliches und eigenes SES reduzierte Väter-Effekt.",
-    transfer:"USA, fundamentale Unterschiede in Sozialversicherung und Migrationsregime – begrenzt übertragbar"
+    title:"Psychisches Wohlbefinden, Mobilität und Sinnesfunktion: Dimensionen für gesundes Altern",
+    sum:"Querschnittsstudie mit WHO-ICOPE-Framework untersuchte, wie Beeinträchtigungen in verschiedenen Domänen der intrinsic capacity mit gesundem Altern bei Älteren assoziiert sind.",
+    result:"Jede zusätzliche beeinträchtigte Domäne reduzierte Healthy-Ageing-Index-Score um 1,87 Punkte (β = −1,87; 95%-KI: −2,68 bis −1,05). Psychische Beeinträchtigung zeigte stärkste Assoziation (β = −12,41; 95%-KI: −14,69 bis −10,12), gefolgt von Mobilität (β = −3,41) und Sinnesfunktion (β = −2,87). Routinemäßiges multidimensionales Assessment kann Risikopatienten identifizieren.",
+    transfer:"Indien; Methodik und Screening-Rahmen auf Deutschland übertragbar, nicht die Zahlen."
   },
   {
-    journal:"Int J Equity Health", year:"2026", pmid:"43206960",
-    author:"Chen X et al.", pubdate:"28.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12939-026-03036-1",
-    pubtype:["Journal Article"], errata:[],
-    title:"Geografische Disparitäten der Lebenserwartung als lokale Gesundheitsungleichheit",
-    sum:"Ökologische Analyse der Lebenserwartung in 18 Distrikten Hongkongs über 15 Jahre zur Messung räumlicher Ungleichheit und ihrer Strukturdeterminanten.",
-    result:"Mittlere Lebenserwartung stieg von 82,3 (2010) auf 86,4 Jahre (2024). Zwischen-Distrikt-Disparität (Standardabweichung) verdoppelte sich von 1,0–1,4 auf 2,9 Jahre. Yau Tsim Mong blieb persistent benachteiligt. Fünf-Jahres-Binnenmigration war einziger statistisch detektierter Strukturfaktor (1,14 Jahre, 95%-KI 0,21–2,07).",
-    transfer:"Hongkong, vergleichbarer Wohlstand; Methode auf deutsche Regionen übertragbar"
+    journal:"Fluids Barriers CNS", year:"2026", pmid:"43212575",
+    author:"Mirloo S et al.", pubdate:"28.09.2026",
+    added:"18.12.2026", doi:"10.1186/s12987-026-00881-8",
+    pubtype:["Journal Article", "Comparative Study"], errata:[],
+    title:"Blut-Hirn-Schranke altert unterschiedlich je Gehirnregion und Geschlecht",
+    sum:"MRT-basierte Studie untersuchte regionale und geschlechtsspezifische Unterschiede in der Blut-Hirn-Schranken-Durchlässigkeit bei 102 gesunden Menschen (19–85 Jahre) und verglich mit Daten von Ratten.",
+    result:"Regionale Heterogenität der Blut-Hirn-Schranken-Eigenschaften nachgewiesen. Mit zunehmendem Alter stieg der Anteil der Gehirnvolumina mit erhöhter Durchlässigkeit bei beiden Geschlechtern; die Altersassoziation war bei Männern signifikant steiler. Frontal- und Occipitalrinde zeigten höheres Plasma-Volumen als Hirnstamm.",
+    transfer:"Kanada/USA; regionale Alterseffekte biologisch unabhängig vom Gesundheitssystem."
   },
   {
-    journal:"Brief Bioinform", year:"2026", pmid:"42960996",
-    author:"Li H et al.", pubdate:"01.09.2026",
-    added:"30.10.2026", doi:"10.1093/bib/bbag605",
+    journal:"IEEE J Transl Eng Health Med", year:"2026", pmid:"43202284",
+    author:"Savelli G et al.", pubdate:"24.09.2026",
+    added:"17.12.2026", doi:"10.1109/JTEHM.2026.3737267",
     pubtype:["Journal Article"], errata:[],
-    title:"Blut-Aging-Uhr unterscheidet reversible Krankheitseffekte von biologischem Altern",
-    sum:"Entwicklung eines Blut-Aging-Prädiktors (BAP) aus 5808 gesunden Individuen; Anwendung zur Messung transienter altersähnlicher Molekularveränderungen bei COVID-19, Sepsis und Depression.",
-    result:"COVID-19-Patienten zeigten durchschnittliche Transcriptomic-Age-Acceleration (AgeAccel) von 9,34 Jahren; Longitudinalanalyse: AgeAccel stieg während Infektion, fiel während Genesung – reversibel, nicht irreversibel. Erhöhte AgeAccel bei Sepsis, Influenza, Major Depression; assoziiert mit Interferon-Signalisierung und Immunaktivierung.",
-    transfer:"Internationale Kohorten; Aging-Clock-Konzept für Versorgung relevant, aber nur als Surrogatmarker"
+    title:"Gebrechlichkeit verbessert Vorhersagen für Hüftfrakturen: Computermodell mit Frailty-Daten",
+    sum:"Validierungsstudie implementierte Frailty-Anpassungen in BoneStrength-Computermodell zur Vorhersage von Hüftfrakturrisiko bei älteren Frauen und testete das Modell gegen drei klinische Osteoporose-Studien.",
+    result:"Implementierung des Fried-Frailty-Phänotyp-Moduls verbesserte Übereinstimmung zwischen vorhergesagter und beobachteter Hüftfraktur-Inzidenz; beobachtete Inzidenz lag in allen drei Validierungskohorten (LIFT, FREEDOM, ARCH) innerhalb des 95%-Akzeptanzintervalls der simulierten Verteilung, wobei frühere Über- bzw. Unterschätzungen korrigiert wurden.",
+    transfer:"USA; Modellierungsmethodik und Frailty-Mechanismus unabhängig vom Gesundheitssystem."
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43212526",
+    author:"Zhang Z et al.", pubdate:"14.09.2026",
+    added:"18.12.2026", doi:"10.1186/s12889-026-29359-w",
+    pubtype:["Journal Article"], errata:[],
+    title:"Bewegung und Schlaf als Schutzfaktoren gegen Frailty im Alter: Dosis-Wirkungs-Studie",
+    sum:"Prospektive Kohortenstudie untersuchte, welche Niveaus von körperlicher Aktivität und Schlafdauer mit niedrigerem Frailty-Risiko und günstigen Frailty-Trajektorien bei Älteren in China assoziiert sind.",
+    result:"Wöchentlich etwa 561 MET-Minuten moderate bis intensive Bewegung und 7–9,33 Stunden Schlaf pro Tag waren mit reduziertem Frailty-Risiko verbunden. Erreichen des Bewegungsniveaus: HR 0,87 (95%-KI: 0,75–0,99) für Frailty-Inzidenz; Schlaf im Zielbereich: HR 0,73 (95%-KI: 0,64–0,84). Kombinierte Erfüllung beider Kriterien zeigte stärkere Schutzwirkung.",
+    transfer:"China, vergleichbare Versicherungssysteme; Ergebnisse zu Aktivität unabhängig von Gesundheitssystem übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2517,7 +2527,7 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#longevity";
 const RADAR_EIGENES = 4;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2531,7 +2541,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},

@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43216048",
+  "journal": "Aging Clin Exp Res",
+  "year": "2026",
+  "author": "Kaur I et al.",
+  "pubdate": "16.10.2026",
+  "added": "19.12.2026",
+  "doi": "10.1007/s40520-026-03534-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien; Methodik und Screening-Rahmen auf Deutschland übertragbar, nicht die Zahlen.",
+  "title": "Psychisches Wohlbefinden, Mobilität und Sinnesfunktion: Dimensionen für gesundes Altern",
+  "sum": "Querschnittsstudie mit WHO-ICOPE-Framework untersuchte, wie Beeinträchtigungen in verschiedenen Domänen der intrinsic capacity mit gesundem Altern bei Älteren assoziiert sind.",
+  "result": "Jede zusätzliche beeinträchtigte Domäne reduzierte Healthy-Ageing-Index-Score um 1,87 Punkte (β = −1,87; 95%-KI: −2,68 bis −1,05). Psychische Beeinträchtigung zeigte stärkste Assoziation (β = −12,41; 95%-KI: −14,69 bis −10,12), gefolgt von Mobilität (β = −3,41) und Sinnesfunktion (β = −2,87). Routinemäßiges multidimensionales Assessment kann Risikopatienten identifizieren.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43216046",
+  "journal": "Aging Clin Exp Res",
+  "year": "2026",
+  "author": "Pak A et al.",
+  "pubdate": "23.10.2026",
+  "added": "19.12.2026",
+  "doi": "10.1007/s40520-026-03548-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Iran; Methodik übertragbar, aber kulturspezifische Lebensmittelkategorien beachten.",
+  "title": "Ernährungsqualität und kognitiver Verfall im Alter: Schutz durch unverarbeitete Lebensmittel",
+  "sum": "Querschnittsstudie untersuchte Assoziationen zwischen Verarbeitungsgrad von Lebensmitteln und kognitiven Störungen bei iranischen älteren Erwachsenen.",
+  "result": "Höhere Aufnahme unverarbeiteter Lebensmittel war mit niedrigerem Odds der major neurocognitive disorder assoziiert (OR 0,55; 95%-KI: 0,32–0,92). Für verarbeitete und hochverarbeitete Lebensmittel zeigte sich keine statistisch signifikante Assoziation. Längsschnittdaten notwendig zur Klärung der Kausalität.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43212575",
+  "journal": "Fluids Barriers CNS",
+  "year": "2026",
+  "author": "Mirloo S et al.",
+  "pubdate": "28.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12987-026-00881-8",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Kanada/USA; regionale Alterseffekte biologisch unabhängig vom Gesundheitssystem.",
+  "title": "Blut-Hirn-Schranke altert unterschiedlich je Gehirnregion und Geschlecht",
+  "sum": "MRT-basierte Studie untersuchte regionale und geschlechtsspezifische Unterschiede in der Blut-Hirn-Schranken-Durchlässigkeit bei 102 gesunden Menschen (19–85 Jahre) und verglich mit Daten von Ratten.",
+  "result": "Regionale Heterogenität der Blut-Hirn-Schranken-Eigenschaften nachgewiesen. Mit zunehmendem Alter stieg der Anteil der Gehirnvolumina mit erhöhter Durchlässigkeit bei beiden Geschlechtern; die Altersassoziation war bei Männern signifikant steiler. Frontal- und Occipitalrinde zeigten höheres Plasma-Volumen als Hirnstamm.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43212526",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Zhang Z et al.",
+  "pubdate": "14.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-29359-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, vergleichbare Versicherungssysteme; Ergebnisse zu Aktivität unabhängig von Gesundheitssystem übertragbar.",
+  "title": "Bewegung und Schlaf als Schutzfaktoren gegen Frailty im Alter: Dosis-Wirkungs-Studie",
+  "sum": "Prospektive Kohortenstudie untersuchte, welche Niveaus von körperlicher Aktivität und Schlafdauer mit niedrigerem Frailty-Risiko und günstigen Frailty-Trajektorien bei Älteren in China assoziiert sind.",
+  "result": "Wöchentlich etwa 561 MET-Minuten moderate bis intensive Bewegung und 7–9,33 Stunden Schlaf pro Tag waren mit reduziertem Frailty-Risiko verbunden. Erreichen des Bewegungsniveaus: HR 0,87 (95%-KI: 0,75–0,99) für Frailty-Inzidenz; Schlaf im Zielbereich: HR 0,73 (95%-KI: 0,64–0,84). Kombinierte Erfüllung beider Kriterien zeigte stärkere Schutzwirkung.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43202284",
+  "journal": "IEEE J Transl Eng Health Med",
+  "year": "2026",
+  "author": "Savelli G et al.",
+  "pubdate": "24.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1109/JTEHM.2026.3737267",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Modellierungsmethodik und Frailty-Mechanismus unabhängig vom Gesundheitssystem.",
+  "title": "Gebrechlichkeit verbessert Vorhersagen für Hüftfrakturen: Computermodell mit Frailty-Daten",
+  "sum": "Validierungsstudie implementierte Frailty-Anpassungen in BoneStrength-Computermodell zur Vorhersage von Hüftfrakturrisiko bei älteren Frauen und testete das Modell gegen drei klinische Osteoporose-Studien.",
+  "result": "Implementierung des Fried-Frailty-Phänotyp-Moduls verbesserte Übereinstimmung zwischen vorhergesagter und beobachteter Hüftfraktur-Inzidenz; beobachtete Inzidenz lag in allen drei Validierungskohorten (LIFT, FREEDOM, ARCH) innerhalb des 95%-Akzeptanzintervalls der simulierten Verteilung, wobei frühere Über- bzw. Unterschätzungen korrigiert wurden.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43162234",
+  "journal": "Med Pr",
+  "year": "2026",
+  "author": "Walusiak-Skorupa J et al.",
+  "pubdate": "15.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.13075/mp.5893.01780",
+  "pubtype": [
+   "Journal Article",
+   "Review",
+   "English Abstract",
+   "Guideline"
+  ],
+  "errata": [],
+  "transfer": "Polen, europäische Versicherungssysteme; Betriebsmedizin-Modell auf Deutschland übertragbar.",
+  "title": "Arbeitsmedizin und längere Erwerbstätigkeit im Alter: vom Ausschlussmodell zur Gesundheitsförderung",
+  "sum": "Qualitative Empfehlungsstudie zur Rolle der Betriebsmedizin bei der Prävention von vorzeitigem Ausscheiden älterer Arbeitnehmer aus dem Arbeitsmarkt.",
+  "result": "Betriebsärzte sollten von passiver Tauglichkeitsprüfung zu aktiver Gesundheitsförderung wechseln: präventive Maßnahmen, frühzeitige Interventionen, Anpassung der Arbeitsbedingungen und Zusammenarbeit mit Arbeitgebern und Beschäftigten zur Erhaltung der Arbeitsfähigkeit. Vorbeugende Koordination und individuelle Anpassung reduzieren Risiko vorzeitigen Ausscheidens.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43206960",
   "journal": "Int J Equity Health",
   "year": "2026",
