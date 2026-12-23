@@ -2460,83 +2460,33 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:22 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Med Pr", year:"2026", pmid:"43162234",
-    author:"Walusiak-Skorupa J et al.", pubdate:"15.12.2026",
-    added:"10.12.2026", doi:"10.13075/mp.5893.01780",
-    pubtype:["Journal Article", "Review", "English Abstract", "Guideline"], errata:[],
-    title:"Arbeitsmedizin und längere Erwerbstätigkeit im Alter: vom Ausschlussmodell zur Gesundheitsförderung",
-    sum:"Qualitative Empfehlungsstudie zur Rolle der Betriebsmedizin bei der Prävention von vorzeitigem Ausscheiden älterer Arbeitnehmer aus dem Arbeitsmarkt.",
-    result:"Betriebsärzte sollten von passiver Tauglichkeitsprüfung zu aktiver Gesundheitsförderung wechseln: präventive Maßnahmen, frühzeitige Interventionen, Anpassung der Arbeitsbedingungen und Zusammenarbeit mit Arbeitgebern und Beschäftigten zur Erhaltung der Arbeitsfähigkeit. Vorbeugende Koordination und individuelle Anpassung reduzieren Risiko vorzeitigen Ausscheidens.",
-    transfer:"Polen, europäische Versicherungssysteme; Betriebsmedizin-Modell auf Deutschland übertragbar."
-  },
-  {
-    journal:"Aging Clin Exp Res", year:"2026", pmid:"43216046",
-    author:"Pak A et al.", pubdate:"23.10.2026",
-    added:"19.12.2026", doi:"10.1007/s40520-026-03548-4",
-    pubtype:["Journal Article"], errata:[],
-    title:"Ernährungsqualität und kognitiver Verfall im Alter: Schutz durch unverarbeitete Lebensmittel",
-    sum:"Querschnittsstudie untersuchte Assoziationen zwischen Verarbeitungsgrad von Lebensmitteln und kognitiven Störungen bei iranischen älteren Erwachsenen.",
-    result:"Höhere Aufnahme unverarbeiteter Lebensmittel war mit niedrigerem Odds der major neurocognitive disorder assoziiert (OR 0,55; 95%-KI: 0,32–0,92). Für verarbeitete und hochverarbeitete Lebensmittel zeigte sich keine statistisch signifikante Assoziation. Längsschnittdaten notwendig zur Klärung der Kausalität.",
-    transfer:"Iran; Methodik übertragbar, aber kulturspezifische Lebensmittelkategorien beachten."
-  },
-  {
-    journal:"Aging Clin Exp Res", year:"2026", pmid:"43216048",
-    author:"Kaur I et al.", pubdate:"16.10.2026",
-    added:"19.12.2026", doi:"10.1007/s40520-026-03534-w",
-    pubtype:["Journal Article"], errata:[],
-    title:"Psychisches Wohlbefinden, Mobilität und Sinnesfunktion: Dimensionen für gesundes Altern",
-    sum:"Querschnittsstudie mit WHO-ICOPE-Framework untersuchte, wie Beeinträchtigungen in verschiedenen Domänen der intrinsic capacity mit gesundem Altern bei Älteren assoziiert sind.",
-    result:"Jede zusätzliche beeinträchtigte Domäne reduzierte Healthy-Ageing-Index-Score um 1,87 Punkte (β = −1,87; 95%-KI: −2,68 bis −1,05). Psychische Beeinträchtigung zeigte stärkste Assoziation (β = −12,41; 95%-KI: −14,69 bis −10,12), gefolgt von Mobilität (β = −3,41) und Sinnesfunktion (β = −2,87). Routinemäßiges multidimensionales Assessment kann Risikopatienten identifizieren.",
-    transfer:"Indien; Methodik und Screening-Rahmen auf Deutschland übertragbar, nicht die Zahlen."
-  },
-  {
-    journal:"Fluids Barriers CNS", year:"2026", pmid:"43212575",
-    author:"Mirloo S et al.", pubdate:"28.09.2026",
-    added:"18.12.2026", doi:"10.1186/s12987-026-00881-8",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Blut-Hirn-Schranke altert unterschiedlich je Gehirnregion und Geschlecht",
-    sum:"MRT-basierte Studie untersuchte regionale und geschlechtsspezifische Unterschiede in der Blut-Hirn-Schranken-Durchlässigkeit bei 102 gesunden Menschen (19–85 Jahre) und verglich mit Daten von Ratten.",
-    result:"Regionale Heterogenität der Blut-Hirn-Schranken-Eigenschaften nachgewiesen. Mit zunehmendem Alter stieg der Anteil der Gehirnvolumina mit erhöhter Durchlässigkeit bei beiden Geschlechtern; die Altersassoziation war bei Männern signifikant steiler. Frontal- und Occipitalrinde zeigten höheres Plasma-Volumen als Hirnstamm.",
-    transfer:"Kanada/USA; regionale Alterseffekte biologisch unabhängig vom Gesundheitssystem."
-  },
-  {
-    journal:"IEEE J Transl Eng Health Med", year:"2026", pmid:"43202284",
-    author:"Savelli G et al.", pubdate:"24.09.2026",
-    added:"17.12.2026", doi:"10.1109/JTEHM.2026.3737267",
-    pubtype:["Journal Article"], errata:[],
-    title:"Gebrechlichkeit verbessert Vorhersagen für Hüftfrakturen: Computermodell mit Frailty-Daten",
-    sum:"Validierungsstudie implementierte Frailty-Anpassungen in BoneStrength-Computermodell zur Vorhersage von Hüftfrakturrisiko bei älteren Frauen und testete das Modell gegen drei klinische Osteoporose-Studien.",
-    result:"Implementierung des Fried-Frailty-Phänotyp-Moduls verbesserte Übereinstimmung zwischen vorhergesagter und beobachteter Hüftfraktur-Inzidenz; beobachtete Inzidenz lag in allen drei Validierungskohorten (LIFT, FREEDOM, ARCH) innerhalb des 95%-Akzeptanzintervalls der simulierten Verteilung, wobei frühere Über- bzw. Unterschätzungen korrigiert wurden.",
-    transfer:"USA; Modellierungsmethodik und Frailty-Mechanismus unabhängig vom Gesundheitssystem."
-  },
-  {
-    journal:"BMC Public Health", year:"2026", pmid:"43212526",
-    author:"Zhang Z et al.", pubdate:"14.09.2026",
-    added:"18.12.2026", doi:"10.1186/s12889-026-29359-w",
-    pubtype:["Journal Article"], errata:[],
-    title:"Bewegung und Schlaf als Schutzfaktoren gegen Frailty im Alter: Dosis-Wirkungs-Studie",
-    sum:"Prospektive Kohortenstudie untersuchte, welche Niveaus von körperlicher Aktivität und Schlafdauer mit niedrigerem Frailty-Risiko und günstigen Frailty-Trajektorien bei Älteren in China assoziiert sind.",
-    result:"Wöchentlich etwa 561 MET-Minuten moderate bis intensive Bewegung und 7–9,33 Stunden Schlaf pro Tag waren mit reduziertem Frailty-Risiko verbunden. Erreichen des Bewegungsniveaus: HR 0,87 (95%-KI: 0,75–0,99) für Frailty-Inzidenz; Schlaf im Zielbereich: HR 0,73 (95%-KI: 0,64–0,84). Kombinierte Erfüllung beider Kriterien zeigte stärkere Schutzwirkung.",
-    transfer:"China, vergleichbare Versicherungssysteme; Ergebnisse zu Aktivität unabhängig von Gesundheitssystem übertragbar."
+    journal:"Adv Gerontol", year:"2026", pmid:"43227120",
+    author:"Yakovlev NN et al.", pubdate:"2026",
+    added:"22.12.2026", doi:"10.34922/AE.2026.39.5.014",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Geriatrisches Assessment vor Gefäßchirurgie: Frailty-Status bestimmt Operabilität",
+    sum:"Prospektive Kohortenstudie an 547 Patienten mit signifikantem Karotisstenose; 402 wurden operiert (Karotis-Endarteriektomie). Geriatrische Syndrome wurden mittels FAS, MMSE, Barthel-Index, Frailty-Index und FAB bewertet.",
+    result:"Schwere Frailty war bei Patienten im hohen Alter 3-mal häufiger als bei älteren Patienten (43,7% vs. 13,8%, p&lt;0,001). Operative Kontraindikationen wurden bei älteren Patienten 3-mal häufiger identifiziert als bei Kontrollen. Frailty-Status war entscheidend für die Bestimmung der Behandlungsstrategie.",
+    transfer:"Russische Klinikdaten, aber Assessment-Verfahren international standardisiert"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#longevity";
 const RADAR_EIGENES = 4;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 7;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 4;
@@ -2546,7 +2496,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},
