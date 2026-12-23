@@ -19,6 +19,24 @@
   "aufgenommen": "2026-12-23"
  },
  {
+  "pmid": "43226173",
+  "journal": "Age Ageing",
+  "year": "2026",
+  "author": "Tomkova K et al.",
+  "pubdate": "30.11.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/ageing/afag364",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Kohortendaten, vergleichbare Methodik zur Alterungsbiologie",
+  "title": "Multi-System-Assessment von Alterungsmerkmalen in Blut und Gewebe",
+  "sum": "Validiertes Toolkit zur simultanen Messung mehrerer biologischer Alterungsmerkmale (Seneszenz, Immunalterung, Mitochondrienfunktion, mTOR-Signalweg, Autophagie) in klinisch zugänglichen Humanproben.",
+  "result": "Toolkit identifizierte ausgeprägte altersabhängige Immunumgestaltung, erhöhte Seneszenz-assoziierte Marker, verminderte Mitochondrienkapazität und veränderte mTOR-Autophagie-Signalgebung zwischen jungen und älteren Spendern. Plattform ermöglicht reproduzierbare Querschnittstudien und translatorische Intervention zur Healthspan-Erweiterung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43216048",
   "journal": "Aging Clin Exp Res",
   "year": "2026",
