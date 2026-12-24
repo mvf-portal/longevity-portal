@@ -2468,28 +2468,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "23. Dez. 2026, 05:22 Uhr";
+const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Adv Gerontol", year:"2026", pmid:"43227120",
-    author:"Yakovlev NN et al.", pubdate:"2026",
-    added:"22.12.2026", doi:"10.34922/AE.2026.39.5.014",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Geriatrisches Assessment vor Gefäßchirurgie: Frailty-Status bestimmt Operabilität",
-    sum:"Prospektive Kohortenstudie an 547 Patienten mit signifikantem Karotisstenose; 402 wurden operiert (Karotis-Endarteriektomie). Geriatrische Syndrome wurden mittels FAS, MMSE, Barthel-Index, Frailty-Index und FAB bewertet.",
-    result:"Schwere Frailty war bei Patienten im hohen Alter 3-mal häufiger als bei älteren Patienten (43,7% vs. 13,8%, p&lt;0,001). Operative Kontraindikationen wurden bei älteren Patienten 3-mal häufiger identifiziert als bei Kontrollen. Frailty-Status war entscheidend für die Bestimmung der Behandlungsstrategie.",
-    transfer:"Russische Klinikdaten, aber Assessment-Verfahren international standardisiert"
+    journal:"J Med Internet Res", year:"2026", pmid:"43231518",
+    author:"Ni Q et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.2196/93064",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis", "Review"], errata:[],
+    title:"Digitale Gesundheitsinterventionen für Frailty im Alter: Meta-Analyse von RCTs zeigt begrenzte Effekte",
+    sum:"Systematische Übersicht und Metaanalyse von 15 RCTs mit 1.034 Teilnehmern zu digitalen Gesundheitsinterventionen (DHEIs) bei älteren Erwachsenen mit Frailty oder Prefrailty (Datenbank-Suche bis Oktober 2026).",
+    result:"DHEIs vs. Standardversorgung: Gehgeschwindigkeit verbesser um 0,18 m/s (95%-KI 0,09–0,28, p=0,02), aber empfindlich gegenüber Sensitivitätsanalysen. Kein signifikanter gepoolter Effekt auf Handgriffstärke, SPPB-Gesamtscore, Timed Up and Go, Stuhl-Stand-Test, Ernährungsrisiko oder Lebensqualität. Vergleich zu nicht-digitalen Interventionen oder anderen aktiven Interventionen: kein Vorteil. Evidenzsicherheit überwiegend niedrig bis sehr niedrig.",
+    transfer:"Internationale Studien, digitale Intervention-Frage kulturübergreifend; externe Validierung für Deutschland erforderlich."
   },
   {
-    journal:"Age Ageing", year:"2026", pmid:"43226173",
-    author:"Tomkova K et al.", pubdate:"30.11.2026",
-    added:"22.12.2026", doi:"10.1093/ageing/afag364",
+    journal:"BMJ Open", year:"2026", pmid:"43228407",
+    author:"Ellwood A et al.", pubdate:"21.12.2026",
+    added:"22.12.2026", doi:"10.1136/bmjopen-2026-119087",
     pubtype:["Journal Article"], errata:[],
-    title:"Multi-System-Assessment von Alterungsmerkmalen in Blut und Gewebe",
-    sum:"Validiertes Toolkit zur simultanen Messung mehrerer biologischer Alterungsmerkmale (Seneszenz, Immunalterung, Mitochondrienfunktion, mTOR-Signalweg, Autophagie) in klinisch zugänglichen Humanproben.",
-    result:"Toolkit identifizierte ausgeprägte altersabhängige Immunumgestaltung, erhöhte Seneszenz-assoziierte Marker, verminderte Mitochondrienkapazität und veränderte mTOR-Autophagie-Signalgebung zwischen jungen und älteren Spendern. Plattform ermöglicht reproduzierbare Querschnittstudien und translatorische Intervention zur Healthspan-Erweiterung.",
-    transfer:"UK-Kohortendaten, vergleichbare Methodik zur Alterungsbiologie"
+    title:"Schmerz und Frailty: Qualitative Analyse zu Auswirkungen auf Lebensqualität älterer Menschen",
+    sum:"Sekundäranalyse von Interviewdaten mit 23 Älteren (≥75 Jahre) in Großbritannien, die mit Schmerz und Gebrechlichkeit leben; Daten von September 2021 bis August 2023.",
+    result:"Patienten berichteten körperliche Einschränkungen und normalisieren Schmerz als normale Alterserscheinung. Eingeschränkte physische Kapazität reduzierte die Fähigkeit zu Bewegung, Hausarbeit und sinnvollen Aktivitäten. Die kumulative biopsychosoziale Last führte zu erniedrigter Stimmung, sozialer Isolation und beeinträchtigtem Selbstwertgefühl. Autoren empfehlen kombinierte psychologische und pharmakologische Ansätze mit individueller Zielplanung.",
+    transfer:"Großbritannien, aber Phänomen universell; Aussagen auf deutsche Pflegepraxis übertragbar."
+  },
+  {
+    journal:"Endocrine", year:"2026", pmid:"43216084",
+    author:"Liang J et al.", pubdate:"19.12.2026",
+    added:"19.12.2026", doi:"10.1007/s12020-026-04826-x",
+    pubtype:["Journal Article"], errata:[],
+    title:"Frailty und ihre Komponenten vorhersagen Übergänge in kardiometabolische Multimorbiditäten",
+    sum:"UK Biobank Multistate-Modellierung an 317.437 Probanden zur Assoziation von Frailty-Phänotyp mit Übergängen zwischen Gesundheit, erster kardiometabolischer Erkrankung, Multimorbiditäten und Tod.",
+    result:"Frailty vs. Non-Frailty: Hazard Ratios (HR) für Übergänge waren 1,74 (Gesundheit→erste Erkrankung), 2,23 (Gesundheit→Tod), 1,51 (erste→Multi), 1,50 (erste→Tod), 1,23 (Multi→Tod). Selbstberichtete langsame Gehgeschwindigkeit hatte größten statistischen Beitrag (30,34–66,20% des Mischungseffekts). Inflammationsmarker erklärten teilweise Frailty-Assoziationen.",
+    transfer:"UK Biobank, vergleichbare Sozialversicherung und Datenqualität wie deutsches System."
+  },
+  {
+    journal:"Herz", year:"2026", pmid:"42970081",
+    author:"Kafka A et al.", pubdate:"02.11.2026",
+    added:"02.11.2026", doi:"10.1007/s00059-026-05398-2",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Biologisches Altern als Zielbereich für Kardio-Prävention: Aging Clocks und erste menschliche Studien",
+    sum:"Perspektivartikel (Autoren TU München) zur Frage, ob biologisches Altern modifizierbar ist und wie Aging Clocks die kardiovaskuläre Risikostratifikation verändern könnten; Übersicht von Tiermodellen, Mechanismen und ersten Human-Trials mit Interventionen (Kalorienbeschränkung, Rapamycin, Taurin, Plasma-Austausch, Ernährung).",
+    result:"Entwicklung organ- und zelltyp-spezifischer Aging Clocks (Herz, Vaskulatur, kardiovaskuläre Zellen) eröffnet Möglichkeit, biologisches Alter als Surrogatendpunkt für klinische Trials zu nutzen. Autoren plädieren dafür, Interventionen zur Verlangsamung biologischen Alterns neben etablierte kardiovaskuläre Präventions- und Therapiestrategien zu stellen. Warnung: Länge und Kosten menschlicher Lebensdauer-Studien bleibt Hürde.",
+    transfer:"Deutschland/europäische Praxis: Aging-Clock-Konzept und Interventionsfrage international, aber Implementierungsmodelle müssen national entwickelt werden."
+  },
+  {
+    journal:"Int J Behav Nutr Phys Act", year:"2026", pmid:"43229242",
+    author:"Herranen P et al.", pubdate:"03.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12966-026-01991-0",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ruhestandsart beeinflusst körperliche Aktivität im höheren Alter über 17 Jahre",
+    sum:"Längsschnitt-Kohortenstudie an 1.958 finnischen Erwerbstätigen (Durchschnittsalter 61,6 Jahre), die Freizeitaktivität nach Rententyp über 17 Jahre verfolgten.",
+    result:"Ruheständler mit Arbeitslosigkeitsrente zeigten die höchste initiale Aktivität (Männer 53,8 MET-h/Woche, Frauen 52,0), erlebten aber zwischen 62 und 80 Jahren den stärksten Rückgang um 20,9 MET-h/Woche bei Männern bzw. 25,4 MET-h/Woche bei Frauen – deutlich mehr als Altersruheständler (Rückgang 8,8 bzw. 19,2 MET-h/Woche). Mit 80 Jahren hatten Altersruheständler die höchste vorhergesagte Aktivität (24,2 MET-h/Woche bei Männern).",
+    transfer:"Finnland, Rentensystem vergleichbar mit Deutschland; externe Validierung erforderlich."
+  },
+  {
+    journal:"BMC Geriatr", year:"2026", pmid:"43229013",
+    author:"Yang Q et al.", pubdate:"03.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12877-026-08426-2",
+    pubtype:["Journal Article"], errata:[],
+    title:"Kognitive Frailty ist reversibel: Übergänge und Prognose in ländlichen älteren Menschen",
+    sum:"China Health and Retirement Longitudinal Study mit 3.243 ländlichen Älteren (2011–2015 Wellen) zur Multi-State-Markov-Modellierung von Übergängen zwischen Zuständen (normal, nur physische Frailty, nur kognitiv, reversible/potentiell reversible kognitive Frailty, Tod).",
+    result:"Bei reversibler kognitiver Frailty (RCF): Übergangsintensität zu nur kognitiv (0,429, 95%-KI 0,359–0,512) und nur physisch (0,291, 95%-KI 0,243–0,349) höher als zu potentiell reversibler kognitive Frailty (0,224). RCF-Patienten zeigten günstigere Prognose als potentiell reversible (Übergangsintensität zu Tod 0,048 vs. höher). Prädiktoren für günstige Übergänge: Alter, Geschlecht, Bildung, körperliche Aktivität, Mangel an Sarcopenie, niedrige depressive Symptome.",
+    transfer:"China, aber ländliche Strukturen und Altersaufbau unterscheiden sich; Reversibilität-Erkenntnis ist grundsätzlich bedeutsam."
+  },
+  {
+    journal:"Adv Gerontol", year:"2026", pmid:"43227113",
+    author:"Tsareva MV et al.", pubdate:"2026",
+    added:"22.12.2026", doi:"10.34922/AE.2026.39.5.007",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Anämie als Geriatrisches Syndrom: Assoziationen mit kognitiver und funktioneller Verschlechterung",
+    sum:"Querschnitt-Vergleichsstudie an 96 Älteren (Durchschnittsalter 76,2 Jahre, 61,5% Frauen) mit Komorbiditäten zur Beziehung zwischen Anämie (WHO-Kriterien) und geriatrischem Status (Kognition, Funktion, Ernährung).",
+    result:"Patienten mit Anämie zeigten signifikanten Hämoglobin-Abfall mit RDW-Anstieg um 14,8%, Inflammationsmarker stiegen (IVI +76,9%, PLR +29,8%, MLR +20%). Kognitiver Verfall (MMSE 22 vs. 26 Punkte), verschlechterte Balance/Gangart, reduzierte ADL/IADL und Mangelernährung. Starke Korrelationen: Hämoglobin – Mangelernährung (r=0,961), Kognitiv (r=0,821), tägliche Aktivität (r=0,751).",
+    transfer:"Russlandsdaten, aber geriatrisches Syndrom-Konzept universal; methodische Übertragbarkeit gegeben."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2514,7 +2564,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "23.12.2026";
+const NEWS_STAND = "24.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},
