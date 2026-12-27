@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43242075",
+  "journal": "Cancer Med",
+  "year": "2027",
+  "author": "Hsu YT et al.",
+  "pubdate": "Jan. 2027",
+  "added": "25.12.2026",
+  "doi": "10.1002/cam4.72573",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Taiwan, andere Länder – Screening-Lücken in jungen Altersgruppen als globales Versorgungsproblem",
+  "title": "Gebärmutterhalskrebs bei jungen Frauen: Steigende Inzidenz und Lebenszeitverkürzung",
+  "sum": "Kohortenstudie mit 60.549 Patienten zur Erfassung altersspezifischer Inzidenztrends und Lebenszeitverlust bei Gebärmutterhalskrebs in Taiwan 2007–2020 im Kontext von Screening-Strategien.",
+  "result": "Während die Gesamtinzidenz sank (APC –3,13 %), stieg die Inzidenz bei Frauen 20–29 Jahre (APC +2,44 %) und 30–39 Jahre (APC +2,35 %) signifikant. Bei invasivem Krebs im Alter 20–29 Jahre betrug die mittlere Lebensdauer nach Diagnose 42,8 Jahre mit Lebenszeitverlust von 14,6 Jahren; die durchschnittlichen Lebenskosten erreichten US$53.865.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43240928",
+  "journal": "Acta Med Okayama",
+  "year": "2026",
+  "author": "Iwai K et al.",
+  "pubdate": "Dez. 2026",
+  "added": "24.12.2026",
+  "doi": "10.18926/AMO/71712",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan; Prinzip der Mundgesundheit als Modulator des biologischen Alterns auf DACH-Länder übertragbar",
+  "title": "Mundgesundheit und Lungenaltern: Schlechte Zahngesundheit assoziiert mit vorzeigertem Lungenalter",
+  "sum": "Querschnittsstudie mit 978 japanischen Erwachsenen (Mittelalter 50,9 Jahre) zur Untersuchung der Assoziation zwischen Mundgesundheit und Lungenalter-Differenz (Lungenalter minus chronologisches Alter ≥20 Jahre als Lungenalter-Verschlechterung).",
+  "result": "20 % (n=194) zeigten Lungenalter-Verschlechterung. In multivariater logistischer Regression waren schlechte Kaufunktion (OR 1,591, 95%-KI 1,020–2,481) und schlechte Mundhygiene (OR 2,441, 95%-KI 1,186–5,026) unabhängig mit Lungenalter-Verschlechterung assoziiert.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239693",
+  "journal": "J Can Dent Assoc",
+  "year": "2026",
+  "author": "Kopycka-Kedzierawski DT et al.",
+  "pubdate": "Dez. 2026",
+  "added": "24.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika/Kanada; Versorgungsorganisation und Prävention auf deutschsprachige Länder übertragbar",
+  "title": "Zahnkaries bei älteren Erwachsenen: Mundgesundheit als Grundlage für gesundes Altern",
+  "sum": "Konferenzbericht mit Schwerpunkt auf Kariesrisiko bei älteren Erwachsenen, die ihre natürlichen Zähne länger behalten, und die Notwendigkeit integrierter Präventions- und Versorgungsansätze zwischen Zahnmedizin und anderen chronischen Erkrankungen.",
+  "result": "Bericht dokumentiert, dass älter werdende Menschen ihre natürlichen Zähne länger behalten – eine Errungenschaft des öffentlichen Gesundheitswesens, aber verbunden mit wichtigen oralen und systemischen Gesundheitsfolgen. Munderkrankungen teilen viele Risikofaktoren mit anderen chronischen Erkrankungen; es wird ein integrierter Ansatz gefordert.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43236181",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Jiang X et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fimmu.2026.2000806",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Zosterimpfstoff-Immunogenität älter werdender Bevölkerung relevant",
+  "title": "Zosterimpfung bei älteren Erwachsenen: Altersabhängige Unterschiede in Immunantworten",
+  "sum": "Longitudinale Immunprofilierung nach Zosterimpfung bei Erwachsenen über 50 Jahren und über 70 Jahren zur Charakterisierung altersabhängiger Unterschiede in zellulärer und serologischer Immunantwort.",
+  "result": "Nach zwei Dosen Zosterimpfstoff zeigten sich altersabhängige Unterschiede in einzelnen zellulären und Serum-Protein-Merkmalen. Bei antigen-spezifischen Antikörper- und gE-spezifischen CD4+-T-Zell-Antworten wurden jedoch keine statistisch signifikanten Unterschiede zwischen den Altersgruppen gefunden. Die Impfstoffeffektivität bleibt bei älteren Erwachsenen erhalten.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43199877",
+  "journal": "BMC Gastroenterol",
+  "year": "2026",
+  "author": "Ding J et al.",
+  "pubdate": "25.09.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12876-026-05369-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, UK Biobank – Biomarker-Ansatz auf europäische Versorgungssysteme übertragbar",
+  "title": "Biologisches Altern vorhersagt chronische Lebererkrankung besser als chronologisches Alter",
+  "sum": "Prospektive UK-Biobank-Kohort mit 325.580 Teilnehmern zur Untersuchung, ob Altersacceleration (biologisches Altern) chronische Lebererkrankung, Zirrhose und leberspezifische Mortalität unabhängig und besser vorhersagt als chronologisches Alter.",
+  "result": "9.876 Lebererkrankungs-Ereignisse traten auf. PhenoAgeAccel zeigte stärkere Effekte auf schwere Endpunkte: Hazard Ratios 2,01 für Gesamtlebererkrankung, 4,19 für Zirrhose, 4,62 für Leberkrebs und 3,98 für leberspezifische Mortalität. Protein-Score-Addition verbesserte die 3-Jahres-AUC für MASLD von 0,827 (nur PRS) auf 0,870 (volles Modell).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43153523",
+  "journal": "PLoS Biol",
+  "year": "2026",
+  "author": "Zhang Y et al.",
+  "pubdate": "08.12.2026",
+  "added": "08.12.2026",
+  "doi": "10.1371/journal.pbio.3004143",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, Belgien; HIV-Langzeit-Versorgung in europäischen Gesundheitssystemen vergleichbar",
+  "title": "HIV und antiretrovirale Therapie: Unterschiedliche Verläufe der Immunalterung",
+  "sum": "Kohortenstudie mit zwei HIV-Kohorten und Kontrollgruppen zur Charakterisierung der Immunalterung mittels Plasma-Proteomica-basierter Alters-Uhr und zu untersuchen, wie einzelne antiretrovirale Medikamente die Immunalterung beeinflussen.",
+  "result": "Immunalterung war bei HIV-Patienten stark beschleunigt und korrelierte mit etablierten DNA-Methylierungs-Altersuhren. Lamivudin-Exposition war mit niedrigerer Immunalterungs-Beschleunigung assoziiert und zeigte koordinierte Modulation von Transkriptionsprogrammen, die der Alterung entgegenwirken. Nukleos(t)id-Reverse-Transkriptase-Inhibitoren und Protease-Inhibitoren zeigten gegensätzliche Effekte.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43239488",
   "journal": "Health Promot Int",
   "year": "2026",
