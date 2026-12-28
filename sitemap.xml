@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://longevity.m-vf.de/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://longevity.m-vf.de/studie/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://longevity.m-vf.de/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/ausschreibungen.html</loc></url>
 <url><loc>https://longevity.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://longevity.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://longevity.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://longevity.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://longevity.m-vf.de/zulassungen.html</loc></url>
+<url><loc>https://longevity.m-vf.de/studie/43235139/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/43229635/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/43229294/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/43229250/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/43229157/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://longevity.m-vf.de/studie/43229046/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://longevity.m-vf.de/studie/43242075/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://longevity.m-vf.de/studie/43240928/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://longevity.m-vf.de/studie/43239693/</loc><lastmod>2026-12-27</lastmod></url>

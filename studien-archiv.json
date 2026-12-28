@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43235139",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Pradhan J et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15545-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südostasien, aber Methode und Befund zu Altern-Ausgaben-Nexus grundsätzlich übertragbar",
+  "title": "Bevölkerungsalterung und Gesundheitsausgaben: Positive Assoziation in Südostasien",
+  "sum": "Untersuchung der Abhängigkeit zwischen Bevölkerungsalterung und Pro-Kopf-Gesundheitsausgaben in südostasiatischen Ländern 2000–2022 unter Kontrolle von Bevölkerungsdichte, BIP und Arbeitslosenquote.",
+  "result": "Jeder Prozentpunkt Bevölkerungsanteil über 65 Jahren war mit signifikant höheren Pro-Kopf-Gesundheitsausgaben assoziiert (positive statistisch signifikante Assoziation, p < 0,05). Die Ergebnisse zeigen, dass Bevölkerungsalterung und Gesundheitsausgaben sich gegenseitig verstärken – Policymaker sollten nachhaltige Finanzierungsstrategien und Prävention kombinieren.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229635",
+  "journal": "CNS Neurosci Ther",
+  "year": "2026",
+  "author": "Li X et al.",
+  "pubdate": "Dez. 2026",
+  "added": "23.12.2026",
+  "doi": "10.1002/cns.71343",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Mausmodelle und Patienten, aber therapeutische Implikation erst in klinischen Studien zu validieren",
+  "title": "Schlaganfall und beschleunigte Seneszenz: TET2-Mangel fördert Zellalterung im Gehirn",
+  "sum": "Untersuchung der Rolle von TET2-Protein in Zellseneszenz nach ischämischem Schlaganfall bei Mausmodellen und Patienten; Test von Vitamin C als TET2-Aktivator.",
+  "result": "TET2-defiziente Mäuse zeigten 24 h nach Schlaganfall erhöhte Seneszenzmarker; Vitamin C als TET2-Aktivator reduzierte Seneszenzmarker in Mäusen und Humanproben. Findings deuten auf TET2-Hochregulation als potenzielle frühe Strategie zur Verringerung von Seneszenz nach Schlaganfall hin.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229294",
+  "journal": "Alzheimers Res Ther",
+  "year": "2026",
+  "author": "Raeesi S et al.",
+  "pubdate": "02.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s13195-026-02192-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada (Montréal), vergleichbares Versicherungssystem und Versorgungskontext",
+  "title": "Bildung schützt vor kognitiver Verschlechterung – unabhängig von Hirnpathologie",
+  "sum": "Querschnitts- und Längsschnitt-Analyse in zwei Kohorten (PREVENT-AD: Risikofälle, n ungeklärt; CIMA-Q: kognitiv unauffällig bis leichte AD, n ungeklärt) zur Assoziation von Bildung und kognitiver Reserve (CR) mit Kognition und Hirnpathologie (weiße Substanzveränderungen, Neurodegeneration, Alzheimer-Biomarker).",
+  "result": "Höhere Bildung assoziiert mit besserer kognitiver Leistung über beide Kohorten, Assoziation persistierte nach Anpassung für zerebrovaskuläre, neurodegenerative und AD-Biomarker. Bildung war stärker mit Baseline-Kognition assoziiert als mit kognitiver Verschlechterung. Keine signifikanten Interaktionen zwischen CR und Pathologie. Education war konsistenteste CR-Proxy.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229250",
+  "journal": "J Neuroeng Rehabil",
+  "year": "2026",
+  "author": "Díaz-Guerra DD et al.",
+  "pubdate": "03.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12984-026-02176-3",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, aber Lückenanalyse zu Prioritäten in Versorgungsforschung relevant",
+  "title": "KI in neuropsychologischer Rehabilitation: Geriatrie dominiert, Erwachsene unterversorgt",
+  "sum": "Bibliometrisch-systematische Übersicht von 4.336 Publikationen 2020–2025 zu KI-Anwendungen in neuropsychologischer Rehabilitation über die Lebensspanne (Kinder 366, Erwachsene 883, Ältere 3.087).",
+  "result": "Geriatrische Forschung überwiegt um Faktor 8 (jährlich ca. 18,5 Artikel/Jahr vs. volatile Muster bei Kindern und Erwachsenen, R²=0,05). Höchste Impact-Nische: VR + Machine Learning für leichte kognitive Beeinträchtigung (Impact 4,25). Erwachsene mit erworbenen Hirnverletzungen bleiben unterversorgt.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229157",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Lu Y et al.",
+  "pubdate": "03.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12933-026-03381-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, aber Frailty-Assessment-Rahmen auf deutschsprachige Versorgung übertragbar",
+  "title": "Kombinierter Entzündungs- und Frailty-Index prognostiziert Herzkreislauf-Stoffwechsel-Multimorbidität",
+  "sum": "Prospektive Kohortenstudie (CHARLS, n=5.586) zur Vorhersage von kardiometabolischer Multimorbidität mittels CTI-FI (kombinierter Index aus C-reaktivem Protein, Triglyzeridglukose und Frailty) über 5 Jahre Nachverfolgung.",
+  "result": "494 Fälle von Multimorbidität; Hazard Ratio pro SD-Anstieg Wave-3-CTI-FI: 1,34 (95%-KI 1,25–1,45); höchstes vs. niedrigstes Quartil: HR 3,26 (95%-KI 2,32–4,60). CTI trug wenig zusätzlich über Frailty-Index hinaus; Prognose erfordert weitere klinische Validierung.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229046",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Murray C et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12877-026-08414-6",
+  "pubtype": [
+   "Scoping Review",
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Überwiegend Nordamerika; Versorgungspolitik-Lücke auch in Deutschland relevant",
+  "title": "Haustiere im Alter: Nutzen versus Risiken – Lücken in Versorgungspolitik",
+  "sum": "Scoping Review von 100 Studien (2026, überwiegend USA n=39, Kanada n=16) zu Ergebnissen und Faktoren, die die Haustier-Haltung älterer Menschen in Gemeinde- und Pflegeinstitutionen nach sozialökologischem Modell formen (intrapersonal bis staatlich).",
+  "result": "Haustiere (meist Hunde n=42) bieten Gesellschaft, soziale Verbindungen und fördern körperliche Aktivität. Risiken: Selbstvernachlässigung, finanzielle Belastung, Tierleid bei Pflegebedarf älterer Menschen. Literatur konzentriert sich auf intrapersonale/interpersonale Ebenen; kommunale, institutionelle und gesetzliche Ebenen untererforscht. Forderung: Pflegeoptionen und finanzielle Unterstützung für ältere Tierhalter.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242075",
   "journal": "Cancer Med",
   "year": "2027",
