@@ -1,5 +1,120 @@
 [
  {
+  "pmid": "43249855",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Tian F et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2026676",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, vergleichbare klinische Endpunkte, Transfer auf deutsches Gesundheitswesen möglich",
+  "title": "Trainingsmodalitäten bei Frailty und Sarkopenie: Netzwerk-Metaanalyse zu Effektstärken",
+  "sum": "Systematische Übersicht und Netzwerk-Metaanalyse von 97 randomisierten Studien zu Trainingsformen (Widerstand, multikomponentes Training, mind-body-Übungen) bei älteren Menschen mit Frailty oder Sarkopenie.",
+  "result": "Griffstärke nach Widerstandstraining +3,45 kg (95%-KI 2,30–4,60; sehr niedriges Vertrauen), nach multikomponententraining +2,67 kg (1,75–3,58; niedriges Vertrauen). Short Physical Performance Battery nach multikomponententraining +1,70 Punkte (1,32–2,08; niedriges Vertrauen), nach Widerstandstraining +0,75 (0,34–1,16). Unterschiede unter der minimal klinisch bedeutsamen Differenz; Vertrauen in die meisten Schätzungen niedrig bis sehr niedrig.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248446",
+  "journal": "PeerJ",
+  "year": "2026",
+  "author": "He H et al.",
+  "pubdate": "22.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.7717/peerj.22070",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, Trainingseffekte kulturübergreifend, aber optimale Dosierung unklar",
+  "title": "Traditionelle chinesische Bewegungspraktiken gegen Sarkopenie und Frailty",
+  "sum": "Metaanalyse von 12 randomisierten Studien (1.205 Teilnehmer) zu TCM-Übungen (Tai Chi, Qigong u.ä.) bei Sarkopenie oder Frailty im Alter.",
+  "result": "TCM-Übungen verbesserten: Sit-to-Stand-Performance (g=1,09, 95%-KI 0,35–1,83), Gehfähigkeit (g=0,23, 0,06–0,41), Gehgeschwindigkeit (g=0,20, 0,05–0,35), Griffstärke (g=0,15, 0,02–0,28), Skelettmuskelmasse (g=0,35, 0,11–0,60). Moderate Evidenzsicherheit für Griffstärke, niedrig für andere Outcomes. Erhebliche Heterogenität bei Sit-to-Stand-Performance.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248155",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Li K et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2000945",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Kohorten, Versorgungsrelevanz für Deutschland, aber Kausalität ungeklärt",
+  "title": "Hörverlust als Risikofaktor für Frailty im Alter",
+  "sum": "Systematische Übersicht und Metaanalyse von 27 Studien (21 Querschnitt, 6 Kohorten) zur Assoziation zwischen Hörverlust und Frailty bei älteren Menschen.",
+  "result": "Querschnittstudien: Hörverlust mit erhöhtem Frailty-Risiko assoziiert (gepoolte OR 1,54, 95%-KI 1,39–1,71; I²=63,4%). Kohortenstudien (ORs): OR 1,90 (1,10–3,27; I²=40,3%). Drei weitere Kohortenstudien mit Hazard Ratios: HR 1,31 (1,12–1,74), HR 1,03 (0,95–1,12), HR 1,63 (1,26–2,12). Egger-Test deutet auf publikationsbias, aber Trim-and-fill-Schätzung bleibt positiv (bereinigt OR 1,45, 1,30–1,60).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247842",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Ehlman MC et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1977440",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (unterschiedliches Versicherungssystem), Modellübertragung auf Deutschland bei angepasster Trägerstruktur möglich",
+  "title": "Vernetzung von medizinischer und Sozialhilfe in der Hausarztpraxis: 6-Jahres-Intervention",
+  "sum": "Interventionsdarstellung des USI GWEP Embedded Care Manager Model: Einbettung von Pflegemanagern der Area Agency on Aging in Hausarztpraxen über 6 Jahre; Analyse von 2.727 Patienten (Oktober 2019 bis April 2026).",
+  "result": "Area-Agency-on-Aging-Pflegemanager wurden in ländliche und unterversorgte urbane Praxen eingebettet, um medizinische und soziale Versorgung zu koordinieren. Intervention demonstrierte umsetzbare Struktur für Systemintegration, aber keine quantifizierten Gesundheitsoutcomes im Abstract berichtet. Fokus auf Workflow-Änderungen und Multiplikatormodell.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244575",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Shin S et al.",
+  "pubdate": "2026",
+  "added": "28.12.2026",
+  "doi": "10.1155/jonm/3483948",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, Mechanismen gesundheitsförderlichen Handelns, aber kulturelle Unterschiede zu Deutschland",
+  "title": "eHealth-Kompetenz und gesundheitsförderliches Verhalten für erfolgreiches Altern",
+  "sum": "Strukturgleichungsmodell mit 230 südkoreanischen Erwachsenen (50–69 Jahre) zu Pfaden zwischen eHealth-Literacy, Selbstwirksamkeit, Gesundheitswahrnehmung und gesundheitsförderlichem Verhalten zu erfolgreichem Altern.",
+  "result": "eHealth-Literacy signifikant positiv assoziiert mit Online-Gesundheitsinformationen-Suche (β=0,57, p<0,001), diese mit gesundheitsförderlichem Verhalten (β=0,59, p<0,001). Gesundheitsförderliches Verhalten stärkster direkter Prädiktor erfolgreiches Altern (β=0,70, p<0,001). eHealth-Literacy zeigte sekundär indirekte Assoziation erfolgreiches Altern via Verhalten (β=0,24, p<0,001). Modellfit gut (CFI=0,948, RMSEA=0,071).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43011813",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhan H et al.",
+  "pubdate": "27.10.2026",
+  "added": "11.11.2026",
+  "doi": "10.3389/fpubh.2026.1869182",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten, comparable exposure assessment, aber biologische Alterungsmarker noch nicht routinemäßig klinisch einsetzbar",
+  "title": "Luftverschmutzung, biologisches Altern und Parodontitis in UK Biobank",
+  "sum": "UK-Biobank-Kohortenstudie (348.247 Erwachsene, Nachverfolgung 16,49 Jahre) zu Assoziation zwischen Feinstaubexposition und Zahnfleischerkrankungen, mediiert durch biologisches Altern.",
+  "result": "Pro SD-Zunahme PM₂,₅: +8% Parodontitis-Risiko (p<0,05), PM₁₀: +4%, NO₂: +10%, NOx: +8%, Luftverschmutzungs-Score: +8%. Biologisches Altern (KDM-BA) vermittelte 1,21–5,42%, PhenoAge 8,52–16,65% der Assoziation. 3.967 Parodontitis-Fälle während Nachverfolgung.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43235139",
   "journal": "BMC Health Serv Res",
   "year": "2026",
