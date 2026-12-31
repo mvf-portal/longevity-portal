@@ -2468,68 +2468,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Geriatr Gerontol Int", year:"2027", pmid:"43251760",
-    author:"Liu Y et al.", pubdate:"Jan. 2027",
-    added:"29.12.2026", doi:"10.1111/ggi.70957",
-    pubtype:["Journal Article", "Systematic Review", "Review"], errata:[],
-    title:"Ernährung und Frailty vorhersagen Komplikationen im Alter unabhängig und gemeinsam",
-    sum:"Systematische Übersicht von 31 Kohortenstudien untersuchte, ob Mangelernährung und Frailty getrennt und kombiniert Krankenhausaufnahmen, Operationskomplikationen, Funktionsverlust und Sterblichkeit bei ≥60-Jährigen vorhersagen.",
-    result:"Mangelernährung und Frailty waren unabhängige Risikofaktoren für negative Ereignisse. Ihre Kombination war mit höherem Risiko assoziiert, besonders bei perioperativen Patienten. Kombinierte Assessments zeigten teilweise bessere Vorhersagekraft als einzelne Parameter.",
-    transfer:"Internationale Kohorten; Ergebnisse auf deutsches Gesundheitssystem übertragbar"
-  },
-  {
-    journal:"Clin Cardiol", year:"2027", pmid:"43251599",
-    author:"Wu K et al.", pubdate:"Jan. 2027",
-    added:"29.12.2026", doi:"10.1002/clc.70576",
+    journal:"Geriatr Gerontol Int", year:"2027", pmid:"43255110",
+    author:"Kawamura K et al.", pubdate:"Jan. 2027",
+    added:"30.12.2026", doi:"10.1111/ggi.70965",
     pubtype:["Journal Article"], errata:[],
-    title:"Maschinelles Lernen identifiziert Frailty-Risiko nach Herzkatheter bei älteren Patienten",
-    sum:"Entwicklung und Validierung eines Random-Forest-Modells zur Vorhersage von Frailty innerhalb 7 Tagen nach perkutaner Koronarintervention (PCI) bei 502 älteren Herzpatienten.",
-    result:"40,6 % der Patienten entwickelten Frailty. Random-Forest-Modell mit 14 Prädiktoren (BNP, Depression, Hämoglobin, Angststörung) zeigte beste Leistung: AUC 0,922, Genauigkeit 86,1 %, F1-Score 0,804. Frühe Identifikation ermöglicht zeitliche Prävention.",
-    transfer:"China; Methode übertragbar, klinische Validierung in Deutschland erforderlich"
+    title:"Sarkopeniedefinition nach AWGS 2025: BMI-Anpassung verbessert Risikostratifikation bei älteren Patienten",
+    sum:"Prospektive Kohortenstudie bei 729 älteren Patienten (Durchschnittsalter 78 Jahre) in einer Frailty-Klinik, die zwei Definitionen der Sarcopenie nach AWGS 2025 Kriterien (höhenangepasst vs. BMI-angepasst) auf ihre prognostische Validität für Stürze und Mortalität/Hospitalisierung prüfte.",
+    result:"Die Prävalenz-Kurven für beide Definitionen kreuzten sich bei BMI 22,3 kg/m². Für Stürze zeigte die höhenangepasste Definition eine linear mit BMI fallende Quote (OR), während die BMI-angepasste Definition ein U-förmiges Muster mit ansteigendem Risiko bei höherem BMI aufwies. Für das Kompositum Tod/Hospitalisierung stieg die OR über alle BMI-Bereiche, besonders in der BMI-angepassten und Either-Definition. Die nicht-linearen Assoziationen deuten darauf hin, dass bei umfassender Risikobewertung – insbesondere bei höherem BMI – die BMI-angepasste oder Either-Definition prognostisch komplementäre Information zur reinen Höhenanpassung liefert.",
+    transfer:"Japan; methodische Leitlinien sind international, aber externe Validierung in Deutschland erforderlich."
   },
   {
-    journal:"Immunol Rev", year:"2027", pmid:"43245360",
-    author:"Metallo A et al.", pubdate:"Jan. 2027",
-    added:"28.12.2026", doi:"10.1111/imr.70205",
+    journal:"Geospat Health", year:"2026", pmid:"43253042",
+    author:"Hu M et al.", pubdate:"23.07.2026",
+    added:"29.12.2026", doi:"10.4081/gh.2026.1504",
+    pubtype:["Journal Article"], errata:[],
+    title:"Gesundheitszugang für Ältere in Bergregionen: Erreichbarkeitslücken und Ungleichheit in China",
+    sum:"Räumliche Analyse der Zugänglichkeit und Gerechtigkeit von Gesundheitseinrichtungen für ältere Menschen in einem bergigen Autonomiegebiet Chinas mit terrain-widerstandsgewichteter Transportnetzbewertung und räumlicher Gerechtheitsmessung.",
+    result:"Von 1.314 administrativen Dörfern hatten 173 (13,17%) eine Erreichbarkeitsscore von null. Auf Gemeinde-Ebene betrug der Gini-Koeffizient 0,293 (begrenzte Gesamtungleichheit), aber lokale Cluster hoher und niedriger Erreichbarkeit blieben bestehen. Kürzeste Reisezeit, nächtliches Licht und Straßendichte zeigten signifikante Erklärungskraft; Gelände-Rauheit einzeln schwach, aber in Kombination mit Verkehrs- und Entwicklungsfaktoren aussagekräftig. Räumliche Muster blieben in Sensitivitätsanalysen stabil.",
+    transfer:"China; Methodik (E2SFCA) ist übertragbar, aber Topographie und Infrastruktur unterscheiden sich grundlegend von Deutschland."
+  },
+  {
+    journal:"J Med Internet Res", year:"2026", pmid:"43253587",
+    author:"Hong S et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.2196/93534",
+    pubtype:["Journal Article"], errata:[],
+    title:"Frailty und Behandlungstoxizität in Krebsforen: Netzwerkanalyse von Alltagssprache älterer Patienten",
+    sum:"Retrospektive soziale Netzwerkanalyse von 11.382 öffentlichen koreanischen Online-Community-Posts (Januar 2010 bis Juli 2025) zu älteren Erwachsenen mit Krebs, um strukturelle Beziehungen zwischen Frailty, Behandlungsmodalität und Symptomerfahrungen abzubilden.",
+    result:"Frailty-Ausdrücke erschienen in nur 3,3% (373/11.382) der Posts versus 57% (6.488/11.382) für Frailty- oder Symptom-bezogene Ausdrücke. Im Behandlungs-Netzwerk hatte der breit definierte Frailty-Knoten die höchste Zentralität. Chirurgie und Chemotherapie zeigten nahezu identische Prävalenz (57,9% bzw. 57,5%), während Radiotherapie signifikant niedriger war (49,2%). Gastrointestinale Dysfunktion, Hautprobleme, Immunsuppression und Appetitlosigkeit zeigten übererwartete Co-Auftritt mit Frailty (Lift 3,09–5,59) – Symptome, die mit Behandlungstoxizität assoziiert sind.",
+    transfer:"Südkorea; Netzwerk-Methodik übertragbar, aber Sprache und Versorgungskontext unterscheiden sich; Datenbasis konzentriert sich auf jüngere Jahre (Pagination-Bias)."
+  },
+  {
+    journal:"Aging (Albany NY)", year:"2026", pmid:"43250215",
+    author:"Soriano V et al.", pubdate:"22.12.2026",
+    added:"28.12.2026", doi:"10.18632/aging.206436",
     pubtype:["Journal Article", "Review"], errata:[],
-    title:"Umweltbelastung beschleunigt biologisches Altern und Entzündung",
-    sum:"Übersichtsarbeit der mechanistischen und epidemiologischen Evidenz, dass chronische Exposition gegenüber Feinstaubpartikeln, Chemikalien und anderen Umweltfaktoren den biologischen Altersmarker (Inflammaging) beschleunigt und altersassoziierte Erkrankungen auslöst.",
-    result:"PM2,5 und weitere Polutanten sind mit kardiometabolischen Erkrankungen assoziiert, unabhängig von klassischen Risikofaktoren. Mechanismen: Zelluläre Seneszenz, NF-κB-Signalisierung, chronische Inflammation. Biologische Altersmarker (Aging Clocks) zeigen Dosis-Wirkungs-Beziehung zu Exposition.",
-    transfer:"Internationale Datengrundlagen; Kausalmodelle auf Deutschland übertragbar, nationale Expositionsdaten erforderlich"
+    title:"Ziel Geroscience: Healthspan statt bloße Lebensverlängerung – Reflektionen über Sinn und Machbarkeit",
+    sum:"Reflexives Essay zur Frage, ob und unter welchen Bedingungen es sinnvoll ist, die menschliche Lebensspanne über die biologische Uhr hinaus zu verlängern, mit kritischer Würdigung von Celluar Reprogramming, Senolytika und Gentherapien.",
+    result:"Die Autoren lehnen das Ziel der Unsterblichkeit ab und argumentieren, dass Geroscience statt auf bloße Lebensverlängerung auf Verbesserung der Healthspan – der Jahre ohne Krankheit – abzielen sollte. Der Tod sei ein konstitutives Merkmal menschlicher Existenz, das Leben Sinn gibt. Medizin sollte vermeidbares Leiden minimieren und Ganzheit inmitten von Widrigkeiten fördern, nicht dem Tod entkommen. Integrative Interventionen müssen alle vier Dimensionen der Gesundheit (körperlich, psychisch, sozial, spirituell) adressieren.",
+    transfer:"USA und international; ethische Argumentation transkulturell, aber Zugang zu Biotechnologien ressourcenabhängig."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43247691",
-    author:"Liu W et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.2034224",
+    journal:"Front Neurol", year:"2026", pmid:"43249620",
+    author:"Liu W et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fneur.2026.1848968",
+    pubtype:["Journal Article", "Observational Study", "Validation Study"], errata:[],
+    title:"Vorhersage postoperativer Frailty nach Aneurysmabehandlung: Ridge-Modell mit vier präoperativen Variablen",
+    sum:"Prospektive Beobachtungsstudie bei 193 Patienten mit intrakranialen Aneurysmen; Entwicklung und interne Validierung eines Ridge-Regressionsmodells zur Vorhersage des Übergangs zu Clinical Frailty Scale ≥5 am postoperativen Tag 7 anhand vier präoperativer Variablen.",
+    result:"50 von 193 Patienten (30,1%) erreichten das Ergebnis (CFS ≥5 postop. Tag 7). Das Vier-Variablen-Modell (Alter, Hypertonie, Schlafqualität präop., CFS präop.) zeigte AUC 0,873 (95% KI 0,815–0,922) im rohen Modell und optimismuskorrigiert 0,865 mit Brier-Score 0,135. Bootstrap-Validierung (1.000 Resamples) bestätigte Stabilität. Reduzierte Modelle ohne CFS (AUC 0,849) oder Schlafqualität (AUC 0,860) zeigten marginale Verschlechterung.",
+    transfer:"China; externe Validierung erforderlich, das Modell adressiert aber akute Frailty-Zustandsänderung statt etablierte Langzeit-Frailty."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43247922",
+    author:"Wang X et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2004799",
     pubtype:["Journal Article"], errata:[],
-    title:"Orale Gebrechlichkeit korreliert mit kognitiven Einschränkungen im Alter",
-    sum:"Querschnittserhebung bei 460 chinesischen Älteren (≥60 Jahre) untersuchte Assoziationen zwischen Mundgesundheit (Oral Frailty Index-8) und kognitiven Beeinträchtigungen (MMSE).",
-    result:"24,3 % zeigten kognitive Beeinträchtigung. Die hohe Risikogruppe hatte 3,3-fach erhöhte Odds (95%-KI: 1,09–9,91) für kognitive Einschränkungen vs. niedrige Risikogruppe. Orale Funktion korrelierte negativ mit Kognition (r=-0,42, p&lt;0,001).",
-    transfer:"China; biologische Plausibilität auf Deutschland übertragbar, kulturelle Faktoren berücksichtigen"
+    title:"Akzeptanz von KI-gestützten Pflegediensten: Ethische Erwartung und Zugehörigkeitsgefühl als Schlüsselfaktoren",
+    sum:"Querschnittsbefragung von 284 Bewohnern einer chinesischen Gemeinde mittels Partial Least Squares Strukturgleichungsmodellierung zur Untersuchung psychologischer Mechanismen der Adoption von KI-integrierten Gesundheits- und Pflegediensten.",
+    result:"Die algorithmische altenengerechte ethische Erwartung hatte den stärksten positiven Effekt auf Zugehörigkeitsgefühl (β=0,342, p&lt;0,001) und Gesundheitsautonomie (β=0,338, p&lt;0,001). Beide Mediatoren erklärten gemeinsam 52,3% der Varianz in Emotion (R²=0,482 und R²=0,456), die wiederum 50,8% der Varianz in Adoptionsabsicht erklärte (β=0,524, p&lt;0,001). Ethische Legitimität erwies sich als primäre Voraussetzung für Technologieakzeptanz im Gesundheitsbereich.",
+    transfer:"China; kulturelle Besonderheiten begrenzen direkte Übertragung, aber Mechanismus der Ethik-Priorisierung relevant."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43246209",
-    author:"Zhou S et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.2030323",
+    journal:"BMC Musculoskelet Disord", year:"2026", pmid:"43235155",
+    author:"Jiang T et al.", pubdate:"19.09.2026",
+    added:"23.12.2026", doi:"10.1186/s12891-026-10512-w",
     pubtype:["Journal Article"], errata:[],
-    title:"Wohnraumsanierung als Gesundheitsprävention für ältere Menschen auf dem Land",
-    sum:"Perspektivarbeit analysiert, wie bauliche Anpassungen (Wärmeschutz, Klimatisierung) in ländlichen Regionen Stürze, Infektionen und Funktionsverlust älterer Menschen verhindern können.",
-    result:"Evidenz aus Isolations-, Heizungs- und nationalen Sanierungsstudien belegt: gezielt verbesserte Räume mit kontrollierten Temperaturen und guter Nutzbarkeit senken Hospitalisierungsrisiken. Fokus auf Kosteneffizienz und tatsächliche Reduktion von Schadstoffen, nicht nur Energiesparen.",
-    transfer:"UK, Neuseeland, EU als Referenz; Deutschland – vergleichbare Baustandards und Rentensicherung"
-  },
-  {
-    journal:"Vopr Kurortol Fizioter Lech Fiz Kult", year:"2026", pmid:"43217649",
-    author:"Mokina NA et al.", pubdate:"15.10.2026",
-    added:"20.12.2026", doi:"10.21320/2309-1355-2026-103-3-72-79",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Klimakur in den Kaukasus verbessert Lungenfunktion und Biomarker des respiratorischen Alters",
-    sum:"Prospektive Kohortenstudie bei 23 Patienten mit chronischer Bronchitis, die zur Behandlung in das Höhenklima von Kislovodsk (800–1242 m) fuhren; Messungen an Tagen 1–2, 3–4, 6–7 und 9–10 erfolgten.",
-    result:"Bis Tag 9–10 signifikante Verbesserungen aller Parameter (p&lt;0,05): SpO₂, Kohlenmonoxid in der Ausatemluft, Spirometrie, elektronische Auskultation. Geschlechtsspezifische Unterschiede: Männer zeigten initial schwerere Symptome und langsamere Erholung (p&lt;0,05–0,01). Besserung von Biomarkern deutet auf Reduktion des biologischen Alters der Atemwege hin.",
-    transfer:"Russland; Klimatotherapie-Effekt auf Lungenfunktion physiologisch plausibel, Übertragung auf deutsche Höhenorte möglich"
+    title:"Neutrophilen-Lymphozyten-Quotient im Alter: altersassoziiertes Merkmal, nicht OA-spezifisch",
+    sum:"Translationalstudie mit Mausmodellen (DMM-Chirurgie, natürliches Altern) und zwei großen klinischen Kohorten (3.482 gesunde Probanden, 564 OA-Patienten), um altersabhängige Dynamik der NLR und ihre Assoziation mit Präsenz und Schweregrad von Osteoarthritis zu untersuchen.",
+    result:"Periphere NLR stieg signifikant mit dem Alter an: bei Männern stärker (β=0,013 pro Jahr, R²=0,04) als bei Frauen (β=0,007 pro Jahr, R²=0,01). Male OA-Patienten zeigten höhere NLR als gesunde Kontrollpersonen in der rohen Analyse, aber dieser Unterschied verschwand nach Adjustment für Alter (adjustierte OR pro 1-SD-Anstieg log-NLR = 1,03, 95% KI 0,90–1,19); 1:1 altersgepaarte Vergleiche zeigten keinen signifikanten Unterschied. NLR korrelierte nicht mit BMI und unterschied sich nicht zwischen Kellgren-Lawrence Grade 3 vs. 4. Ergebnisse repliziert in NHANES.",
+    transfer:"USA und China; Alterseffekt universal, aber externe Validierung in Deutschland fehlt; NLR sollte mit Alter als Confounder interpretiert werden."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2554,7 +2564,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "30.12.2026";
+const NEWS_STAND = "31.12.2026";
 const NEWS = [
   {titel:"Demenzregister digiDEM Bayern bis 2029 durch Freistaat gesichert", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/demenzregister-digidem-bayern-bis-2029-durch-freistaat-gesichert/"},
   {titel:"Geriatrische Standards in der Notfallreform: DGG sieht Lücken", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/geriatrische-standards-in-der-notfallreform-dgg-sieht-luecken/"},
