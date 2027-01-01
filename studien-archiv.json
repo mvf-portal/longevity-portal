@@ -18,6 +18,24 @@
   "aufgenommen": "2027-01-01"
  },
  {
+  "pmid": "43260410",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Jabeen S et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2008776",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, vergleichbares Pensionssystem, aber Selektionsbias schränkt Übertragbarkeit ein",
+  "title": "Vermögensanlage und Gedächtnisleistung im Alter",
+  "sum": "Längsschnittstudie an 11.348 englischen Erwachsenen ab 50 Jahren (Durchschnittsalter 66,9), die untersucht, ob erstmalige Aktienbeteiligungen mit Veränderungen der kognitiven Leistung assoziiert sind.",
+  "result": "Personen mit Aktienbesitz zeigten innerhalb der Person nach Einstieg in den Aktienmarkt Verbesserungen beim episodischen Gedächtnis (+0,067 SD, p < 0,001) und bei der Zahlenserie-Subtraktion (+0,144 SD, p < 0,001), nicht aber bei verbaler Flüssigkeit. Die Assoziationen waren dominiert durch positive Selektion, kausale Interpretation daher limitiert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43259519",
   "journal": "Med J Aust",
   "year": "2027",
@@ -70,6 +88,24 @@
   "title": "Sarkopenie als systemisches Syndrom: Therapieoptionen und Versorgungslücken",
   "sum": "Narrative Übersicht zur Pathophysiologie der Sarkopenie, Beziehungen zu Multimorbiditäten (Metabolisches Syndrom, Typ-2-Diabetes, Herzsuffizienz, Osteoporose) und Bewertung non-pharmakologischer und pharmakologischer Interventionen.",
   "result": "Widerstandstraining und Ernährungsergänzung zeigen Wirksamkeit; Myostatin-Inhibitoren und Androgen-Rezeptor-Modulatoren erwogen. Autorenteam identifiziert multiple diagnostische Definitionen (EWGSOP2, IWGS, FNIH, AWGS) als Grenze, nicht nur als Limitation, da bevölkerungsspezifische Cut-offs ethnische Unterschiede abbilden. Evidence-Heterogenität und Translationshindernisse erfordern hochwertige prospektive Kohorten und personalisierte Strategien.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43229319",
+  "journal": "Clin Epigenetics",
+  "year": "2026",
+  "author": "Liu J et al.",
+  "pubdate": "04.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s13148-026-02248-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank, vergleichbare Bevölkerungsstruktur, aber epigenetische Marker noch nicht in Routineversorgung",
+  "title": "Kardiovaskuläre Gesundheit und biologisches Alter als Prädiktoren für chronische Atemwegserkrankungen",
+  "sum": "Prospektive Kohortenstudie mit 181.955 UK-Biobank-Teilnehmern, die Kardiovaskuläre Gesundheit (LE8-Score), biologisches Alter (PhenoAgeAccel) und Methylierungsmuster hinsichtlich COPD-, Asthma- und IPF-Risiko untersucht.",
+  "result": "Höheres PhenoAgeAccel war mit erhöhtem Risiko für chronische Atemwegserkrankungen assoziiert; höherer LE8-Score mit niedrigerem Risiko. Kombiniert (hohe kardiovaskuläre Gesundheit + biologisch jünger) zeigten sich niedrigste Risiken insgesamt sowie für alle Subtypen. 287 DNA-Methylierungs-CpG-Sites waren mit Atemwegserkrankungen verknüpft.",
   "aufgenommen": "2027-01-01"
  },
  {
