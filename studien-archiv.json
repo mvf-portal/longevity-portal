@@ -1,5 +1,78 @@
 [
  {
+  "pmid": "43261452",
+  "journal": "Clin Interv Aging",
+  "year": "2026",
+  "author": "Li S et al.",
+  "pubdate": "26.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.2147/CIA.S657708",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Querschnitt; Symptom-Netzwerk-Ansatz universell einsetzbar.",
+  "title": "Tagesmüdigkeit als Schlüsselsymptom: Netzwerk-Beziehungen bei Sarkopenie",
+  "sum": "Bei 279 Patienten mit Sarkopenie wurden Schlafstörungen, depressive Symptome und Frailty mittels Netzwerkanalyse untersucht.",
+  "result": "Tagesmüdigkeit zeigte den höchsten Einflussgrad im Symptom-Netzwerk; Müdigkeit fungierte als Brückensymptom zwischen depressiven Symptomen und Frailty, eine wahrgenommene Energielosigkeit verband beide Domänen. Early identification dieser Symptome kann Patienten mit emotionalen und funktionalen Beeinträchtigungen früh erfassen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259519",
+  "journal": "Med J Aust",
+  "year": "2027",
+  "author": "Bailey DX et al.",
+  "pubdate": "Jan. 2027",
+  "added": "31.12.2026",
+  "doi": "10.5694/mja2.70367",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien; Methode und Indikatoren-Framework auf Deutschland übertragbar, spezifische Australian-Anpassungen beachten.",
+  "title": "Messbare Qualität der Altenpflege: 109 validierte Indikatoren für neun Settings",
+  "sum": "Delphi-Prozess mit Experten aus Klinik, Wissenschaft, Pflege und Politik zur Bewertung von 442 Qualitätsindikatoren über neun Versorgungssettings hinweg.",
+  "result": "442 Indikatoren auf 109 hochwertige reduziert, die Endorsement-Kriterien erfüllen (Mittelwert ≥7 bei Wichtigkeit und wissenschaftlicher Akzeptabilität, ≥5 bei Gebrauchstauglichkeit, Konsens erreicht). Für alle 81 Versorgungsdomänen und neun Settings wurden Höchstbewertungen vergeben.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259130",
+  "journal": "Appl Psychol Health Well Being",
+  "year": "2027",
+  "author": "Ma S et al.",
+  "pubdate": "Feb. 2027",
+  "added": "30.12.2026",
+  "doi": "10.1111/aphw.70282",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Fünf Länder (USA, China, Europa, Mexiko); SHARE-Daten aus Deutschland übertragbar.",
+  "title": "Funktionsverlust führt zu Depression: Längsschnittbefund aus fünf Altenskohorte",
+  "sum": "Fünf längsschnittliche Kohorten (HRS, CHARLS, SHARE, ELSA, MHAS; n≥50 Jahre) wurden analysiert, um die Assoziation zwischen ADL-Einschränkungen und depressiven Symptomen zu testen.",
+  "result": "ADL-Einschränkungen waren konsistent mit erhöhtem Risiko depressiver Symptome verbunden (nichtlineares Dosis-Wirkungs-Muster). Cross-lagged Panel-Analysen zeigten, dass ADL-Limitierungen zu Baseline depressive Symptome beim Follow-up vorhersagten; umgekehrte Assoziationen nicht nachgewiesen. Heterogenität zwischen Populationen und Kulturen vorhanden.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43251922",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Liu Z et al.",
+  "pubdate": "14.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.3389/fimmu.2026.1975906",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "China (primär); pathophysiologische und therapeutische Rahmen international anwendbar.",
+  "title": "Sarkopenie als systemisches Syndrom: Therapieoptionen und Versorgungslücken",
+  "sum": "Narrative Übersicht zur Pathophysiologie der Sarkopenie, Beziehungen zu Multimorbiditäten (Metabolisches Syndrom, Typ-2-Diabetes, Herzsuffizienz, Osteoporose) und Bewertung non-pharmakologischer und pharmakologischer Interventionen.",
+  "result": "Widerstandstraining und Ernährungsergänzung zeigen Wirksamkeit; Myostatin-Inhibitoren und Androgen-Rezeptor-Modulatoren erwogen. Autorenteam identifiziert multiple diagnostische Definitionen (EWGSOP2, IWGS, FNIH, AWGS) als Grenze, nicht nur als Limitation, da bevölkerungsspezifische Cut-offs ethnische Unterschiede abbilden. Evidence-Heterogenität und Translationshindernisse erfordern hochwertige prospektive Kohorten und personalisierte Strategien.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43255110",
   "journal": "Geriatr Gerontol Int",
   "year": "2027",
