@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43264247",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Hu Y et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.1989476",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China mit eigenem Rentensystem; aber Lebenslauf-Effekte sozioökonomischer Verhältnisse auf Gebrechlichkeit gelten übergreifend",
+  "title": "Frühe sozioökonomische Verhältnisse prägen Gebrechlichkeitsverlauf im Alter",
+  "sum": "Längsschnittstudie mit 4.834 chinesischen Erwachsenen (≥45 Jahre; 2011–2020) identifizierte drei Frailty-Trajektorien mittels Frailty Index und untersuchte deren Assoziation mit frühem Familien-SES.",
+  "result": "Drei Frailty-Trajektorien wurden identifiziert: rapid ansteigend (3,54%), stabil (75,34%), graduell ansteigend (21,12%). Mittlerer früher Familien-SES war mit geringerem Risiko für rapid ansteigende (RRR = 0,58; 95%-KI: 0,40–0,85) und graduell ansteigende (RRR = 0,72; 95%-KI: 0,62–0,85) Trajektorien versus niedriger SES verbunden nach DAG-gestützter Adjustment.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264231",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Shinjo H et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.1980368",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan vergleichbar; Messverfahren (Akzelerometrie) international etabliert",
+  "title": "Bewegungsverhalten und Leistungsfähigkeit: MVPA erhöht Ganggeschwindigkeit und Muskelkraft im Alter",
+  "sum": "Studie untersuchte, wie die zeitliche Verteilung von Bewegung, leichter Aktivität, moderater bis intensiver Aktivität und Schlaf über 24 Stunden mit der physischen Leistung bei 716 älteren Erwachsenen (≥65 Jahre) in Japan zusammenhängt.",
+  "result": "Eine höhere relative Proportion moderater bis intensiver körperlicher Aktivität (MVPA) war assoziiert mit schnellerem Gehen (β = 0,15; 95%-KI: 0,11–0,19), größerer Kniestreckerkraft (β = 1,77; 95%-KI: 1,01–2,53) und höherem Lower-Extremity-Phase-Angle (β = 0,17; 95%-KI: 0,11–0,22; alle p < 0,001). Das Umlagern von täglich 10 oder 30 Minuten von Sedentarverhalten, leichter Aktivität oder Schlaf zu MVPA zeigte günstige Effekte.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263533",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Soh WW et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1136/bmjopen-2026-117931",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Singapur; Befunde zu würdevoller Versorgung sind kulturübergreifend relevant, aber Gesundheitssystem und Ressourcenlage unterscheiden sich von Deutschland",
+  "title": "Würdevolle Versorgung älterer Menschen: Autonomie und empathische Kommunikation als Schlüssel",
+  "sum": "Qualitative Studie mit 73 Teilnehmern (63 ältere ab 60 Jahren, 10 Gesundheitsfachpersonen) in Singapur identifizierte Faktoren würdevoller, reaktiver und respektvoller Pflege für ältere Menschen.",
+  "result": "Drei zentrale Dimensionen wurden identifiziert: Würde (Ältere berichteten weniger Respekt bei Sprachbarrieren, niedrigem Sozialstatus und Eile der Fachpersonen), Autonomie (Information, gemeinsame Entscheidungsfindung, Einwilligung), empathische Kommunikation (Worries anerkennen, beruhigen, Tempo anpassen). Organisatorische und kulturelle Faktoren (begrenzte Information, kurze Konsultationen, Sprachdiskordanz) beeinträchtigten würdevolle Versorgung. Empfohlen: Care Coordinators, klare Serviceinformation, Sprachunterstützung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43232456",
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "year": "2026",
+  "author": "Kyprakis I et al.",
+  "pubdate": "Juli 2026",
+  "added": "23.12.2026",
+  "doi": "10.1109/EMBC60369.2026.11837155",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Methodenvalidierung; Übertragung auf deutsche Kliniken benötigt lokale Validierung und Datenschutzkonformität",
+  "title": "Frailty-Monitoring im Alter durch tragbare Sensoren und maschinelles Lernen",
+  "sum": "Pilotstudie untersuchte, ob Smartwatch-Daten (körperliche Aktivität, Schlaf) kombiniert mit EKG-basierter Herzratenvariabilität Frailty-bezogene funktionelle Veränderungen bei älteren Brustkrebspatientinnen vorhersagen können.",
+  "result": "Bei 462 FACIT-Fatigue-Messungen und 233 Handgriff-Messungen erreichte das Modell für Handgriffstärke eine balancierte Accuracy/F1 von 0,68±0,08/0,67±0,09 bei Monat 3 und 0,70±0,10/0,69±0,08 bei Monat 6. Für FACIT-F betrug die Accuracy 0,59±0,04/0,58±0,06 (M3) und 0,64±0,05/0,63±0,07 (M6). Smartwatch-Aktivität und Schlaf waren stärkste Prädiktoren; Herzratenvariabilität bot komplementäre Information.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43230597",
+  "journal": "J Dev Orig Health Dis",
+  "year": "2026",
+  "author": "Mekonnen EG et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1017/S2040174426101093",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Australien; Methode international relevant, aber externe Validierung in Deutschland erforderlich",
+  "title": "Perinatale Faktoren und Alterungsmarker identifizieren Stoffwechselrisiko in frühem Erwachsenenalter",
+  "sum": "Entwicklung und interne Validierung eines Vorhersagemodells für metabolisches Syndrom bei 752 22-Jährigen mit Daten aus der Raine Study; Prüfung, ob Alterungsmarker (DunedinPACE, Hannum-Age, Telomerlänge) zusätzlichen Nutzen bieten.",
+  "result": "Modell 1 (perinatale Faktoren: mütterliches Alter, BMI, Gestationsdiabetes, Thyreoiditis, Rauchen, Frühgeburt, Geburtsgewicht) erreichte AUC = 0,74 (n=752), mit guter Diskrimination und bescheidener Kalibrierung. Metabolisches Syndrom-Prävalenz: 9,4%. Addition von DunedinPACE, Hannum-Age oder Telomerlänge ergab AUC von 0,72–0,73 (n=664) — marginal besser als Modell 1 allein. Perinatale Variablen bieten praktisches, kosteneffektives Screening ohne Biomarker-Mehrwert.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43067150",
+  "journal": "Geriatr Nurs",
+  "year": "2026",
+  "author": "Pengpid S et al.",
+  "pubdate": "21.11.2026",
+  "added": "21.11.2026",
+  "doi": "10.1016/j.gerinurse.2026.104450",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südafrika mit anderer Sozialstruktur; aber Mes­sung (Handgriff, Taillenumfang) standardisiert, Ergebnisse auf Universal­mechanismen hinweisend",
+  "title": "Handgriffstärke und Bauchfett: Dynamik und Gesundheitsfolgen im ländlichen Alter",
+  "sum": "Längsschnittstudie mit 11.073 Beobachtungen von 40-Jährigen und älteren in Südafrika (2015–2022) untersucht Zusammenhang von Dynapenie (reduzierte Handgriffstärke), abdominaler Adipositas und deren Kombinationen mit Schmerz, depressiven Symptomen und Einsamkeit.",
+  "result": "Zunahme abdominaler Adipositas war assoziiert mit schlechterer Selbsteinschätzung der Gesundheit und mehr Schmerzinterferenz in Gesamtstichprobe und bei Frauen sowie mit mehr depressiven Symptomen bei Männern. Dynapenie bei Männern war assoziiert mit mehr depressiven Symptomen und Einsamkeit sowie niedrigerer Lebenszufriedenheit. Dynapene abdominale Adipositas (DAO) zeigte begrenzte Assoziation mit negativen Ergebnissen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43261452",
   "journal": "Clin Interv Aging",
   "year": "2026",
